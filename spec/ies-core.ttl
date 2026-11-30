@@ -44,7 +44,7 @@
    A mid-level ontology built upon IES-Top providing a common foundational layer of patterns and concepts useful for expressing information in all manner of domains.
    """@en-GB ;
    dcterms:created "2025-09-30"^^xsd:date ;
-   dcterms:modified "2026-11-16"^^xsd:date ;
+   dcterms:modified "2026-11-30"^^xsd:date ;
    dcterms:publisher "UK Department for Business and Trade"@en-GB ;
    dcterms:language "en-GB" ;
    dcterms:license <https://spdx.org/licenses/MIT.html> ;
@@ -203,7 +203,6 @@ ies_core:attribute rdfs:label "attribute" .
 ies_core:attribute dcterms:identifier "{4AC55554-9E8C-43a4-BAF8-5CC912A6BE07}" . 
 ies_core:attribute rdfs:comment "Attributes are not as widely used in IES, they are only used as pragmatic shortcuts for more philosophically complex structures." . 
 ies_core:attribute rdfs:domain ies_top:Thing . 
-ies_core:attribute rdfs:range rdfs:Literal . 
 ies_core:BirthState rdf:type rdfs:Class . 
 ies_core:BirthState rdfs:label "Birth State" . 
 ies_core:BirthState dcterms:identifier "{63855454-6AB8-44fb-B61E-83D442B44FD0}" . 
@@ -212,7 +211,7 @@ ies_core:BirthState rdfs:subClassOf ies_core:LivingOrganism .
 ies_core:Capability rdf:type rdfs:Class . 
 ies_core:Capability rdfs:label "Capability" . 
 ies_core:Capability dcterms:identifier "{36F517D6-27EA-47f0-A8AA-4F92DEFFD333}" . 
-ies_core:Capability rdfs:comment "A Disposition where all the instances share the same capability. It may be that the State has never actually done the thing it is capable of - e.g. an aircraft capable of Mach 2 but that has not yet flown that fast. Example: Vehicles capable of Mach 2" . 
+ies_core:Capability rdfs:comment "A Disposition where all the instances share the same capability. It may be that the State has never actually done the thing it is capable of - e.g. an aircraft capable of Mach 2 but that has not yet flown that fast.Example: Vehicles capable of Mach 2" . 
 ies_core:Capability rdfs:subClassOf ies_core:Disposition . 
 ies_core:category rdf:type owl:ObjectProperty . 
 ies_core:category rdfs:label "category" . 
@@ -523,7 +522,6 @@ ies_core:hasTheme dcterms:identifier "{E6FD0971-B0EF-48ec-A6A0-D0EDB0E0C3AB}" .
 ies_core:hasTheme rdfs:comment "A couple linking an Activity to a Thing that is a theme (or topic).Examples:* An Activity being investigated after it occurred.* A general investigation into a Location.* A Meeting discussing a new project* A VoiceCall about a Vehicle." . 
 ies_core:hasTheme rdfs:domain ies_core:Activity . 
 ies_core:hasTheme rdfs:subPropertyOf ies_top:couple . 
-ies_core:hasTheme rdfs:range ies_top:Thing . 
 ies_core:HumanMadeSystem rdf:type rdfs:Class . 
 ies_core:HumanMadeSystem rdfs:label "Human Made System" . 
 ies_core:HumanMadeSystem dcterms:identifier "{F6B05D87-5FD9-437d-B2B2-366407489912}" . 
@@ -637,7 +635,7 @@ ies_core:iso8601PeriodRepresentation rdfs:subPropertyOf ies_core:attribute .
 ies_core:isRepresentedAs rdf:type owl:ObjectProperty . 
 ies_core:isRepresentedAs rdfs:label "is represented as" . 
 ies_core:isRepresentedAs dcterms:identifier "{37400026-3E6B-4960-A8E8-832C55DDB10F}" . 
-ies_core:isRepresentedAs rdfs:comment "A couple that asserts a Representation is part of another Representation" . 
+ies_core:isRepresentedAs rdfs:comment "A couple that asserts a representation (a set of instances of the same reference), in someway, refers to a thing." . 
 ies_core:isRepresentedAs rdfs:subPropertyOf ies_top:couple . 
 ies_core:isRepresentedAs rdfs:range ies_core:Representation . 
 ies_core:Journey rdf:type rdfs:Class . 
@@ -645,7 +643,6 @@ ies_core:Journey rdfs:label "Journey" .
 ies_core:Journey dcterms:identifier "{52E9683F-DEA0-4845-B75C-D2B218F5BB49}" . 
 ies_core:Journey rdfs:comment "An EndToEndActivity which is made up of two or more Movements" . 
 ies_core:Journey rdfs:subClassOf ies_core:EndToEndActivity . 
-ies_core:Journey rdfs:subClassOf ies_core:Movement . 
 ies_core:Language rdf:type rdfs:Class . 
 ies_core:Language rdfs:label "Language" . 
 ies_core:Language dcterms:identifier "{33330343-4547-4cf1-9277-F2EB5548724F}" . 
