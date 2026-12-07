@@ -1254,7 +1254,7 @@ Printed
 
 
 ### <a id="cfba30c1-9012-43c0-b2c9-4d90a4f5f359"></a>FoundOrganization
-A Create activity where an Organization is founded
+A Create Activity where an Organization is founded
 
 
 ### <a id="519227c7-5c84-4ae0-8e44-b6eeb29e4f58"></a>FusionOfIntegralParts
