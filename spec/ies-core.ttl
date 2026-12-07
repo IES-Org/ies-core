@@ -33,6 +33,7 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix ies_top: <http://purl.org/ies/top/v0/ont/> .
+@prefix ical: <http://www.w3.org/2002/12/cal/ical#> .
 @prefix ies_core: <http://purl.org/ies/core/v0/ont/> .
 
 
@@ -44,7 +45,7 @@
    A mid-level ontology built upon IES-Top providing a common foundational layer of patterns and concepts useful for expressing information in all manner of domains.
    """@en-GB ;
    dcterms:created "2025-09-30"^^xsd:date ;
-   dcterms:modified "2026-12-04"^^xsd:date ;
+   dcterms:modified "2026-12-07"^^xsd:date ;
    dcterms:publisher "UK Department for Business and Trade"@en-GB ;
    dcterms:language "en-GB" ;
    dcterms:license <https://spdx.org/licenses/MIT.html> ;
@@ -77,7 +78,7 @@ ies_core:Accessor rdfs:subClassOf ies_core:Participation .
 ies_core:Account rdf:type rdfs:Class . 
 ies_core:Account rdfs:label "Account" . 
 ies_core:Account dcterms:identifier "{7D2BC61D-67E3-423f-9CC1-AB4C6FEC8551}" . 
-ies_core:Account rdfs:comment "An EndToEndActivity that is the collection of all activities that are part of the act of a providing a service between service provider and service consumer." . 
+ies_core:Account rdfs:comment "An EndToEndActivity that is the collection of all activities that are part of the act of providing a service between service provider and service consumer." . 
 ies_core:Account rdfs:subClassOf ies_core:EndToEndActivity . 
 ies_core:AccountAdminActivity rdf:type rdfs:Class . 
 ies_core:AccountAdminActivity rdfs:label "Account Admin Activity" . 
@@ -127,9 +128,9 @@ ies_core:AccountUpdate rdfs:subClassOf ies_core:AccountAdminActivity .
 ies_core:aCopyOf rdf:type owl:ObjectProperty . 
 ies_core:aCopyOf rdfs:label "a copy of" . 
 ies_core:aCopyOf dcterms:identifier "{AFB98A78-7F58-4a5a-9CC0-F140811BCCD5}" . 
-ies_core:aCopyOf rdfs:comment """An rdf:type relationship that asserts a Document is a copy of WorkOfDocumentation
+ies_core:aCopyOf rdfs:comment """An rdf:type relationship that asserts an IndividualDocument is a copy of a WorkOfDocumentation
 
-Note: Document instances are individual physical documents whereas WorkOfDocumentation is the general case of a document - e.g. \"War and Peace\" vs \"my copy of War and Peace\"""" . 
+Note: IndividualDocument instances are individual physical documents whereas WorkOfDocumentation is the general case of a document - e.g. \"War and Peace\" vs \"my copy of War and Peace\"""" . 
 ies_core:aCopyOf rdfs:subPropertyOf rdf:type . 
 ies_core:aCopyOf rdfs:domain ies_core:IndividualDocument . 
 ies_core:aCopyOf rdfs:range ies_core:WorkOfDocumentation . 
@@ -320,7 +321,7 @@ ies_core:CriminalOrganization skos:broader ies_core:Organization .
 ies_core:DeathState rdf:type rdfs:Class . 
 ies_core:DeathState rdfs:label "Death State" . 
 ies_core:DeathState dcterms:identifier "{31B164C8-443C-4457-A4D3-EABED321FD93}" . 
-ies_core:DeathState rdfs:comment "A state at the conclusion a LivingOrganism's spatiotemporal extent." . 
+ies_core:DeathState rdfs:comment "A state at the conclusion of a LivingOrganism's spatiotemporal extent." . 
 ies_core:DeathState rdfs:subClassOf ies_core:LivingOrganism . 
 ies_core:Department rdf:type skos:Concept . 
 ies_core:Department rdfs:label "Department" . 
@@ -633,7 +634,7 @@ ies_core:IndividualDocument rdfs:label "Individual Document" .
 ies_core:IndividualDocument dcterms:identifier "{54A8E3BE-4B61-4362-92F2-3FB021DCD970}" . 
 ies_core:IndividualDocument rdfs:comment """An Artefact that is a written, photographed or drawn representation of thoughts. This might include, but not limited to, formal reports, books, legal instruments. Such documents might exist in a wide variety of forms, both printed and in electronic form.
 
-Note: this is an individual document  - i.e. physical or (rarely) a specific electronic copy (e.g. on a specific hard disk...told you it was rare). In most cases, we refer to the document in general - WorkOfDocumentation""" . 
+Note: this is an individual document - i.e. physical or (rarely) a specific electronic copy (e.g. on a specific hard disk...told you it was rare). In most cases, we refer to the document in general - WorkOfDocumentation""" . 
 ies_core:IndividualDocument rdfs:subClassOf ies_core:Artefact . 
 ies_core:IndividualDocument ies_top:powertype ies_core:SetOfIndividualDocuments . 
 ies_core:IndividualDocumentID rdf:type skos:Concept . 
@@ -714,7 +715,7 @@ ies_core:ISO3166_1Alpha_3 rdfs:subClassOf ies_core:GeoIdentity .
 ies_core:iso8601DurationRepresentation rdf:type owl:DatatypeProperty . 
 ies_core:iso8601DurationRepresentation rdfs:label "iso8601 duration representation" . 
 ies_core:iso8601DurationRepresentation dcterms:identifier "{098E6261-4D32-475c-8DE1-33DAA558D478}" . 
-ies_core:iso8601DurationRepresentation rdfs:comment """A ISO8601 duration (as xsd:duration) that represents the duration of states within this set. 
+ies_core:iso8601DurationRepresentation rdfs:comment """An ISO 8601 duration (as xsd:duration) that represents the duration of states within this set. 
 
 This representation is also encoded in the URI of the SetOfStatesWithParticularDuration, this is an additional required attribute to enable querying by duration and SPARQL temporal operations.""" . 
 ies_core:iso8601DurationRepresentation rdfs:range xsd:duration . 
@@ -723,7 +724,7 @@ ies_core:iso8601DurationRepresentation rdfs:domain ies_core:SetOfStatesWithParti
 ies_core:iso8601PeriodRepresentation rdf:type owl:DatatypeProperty . 
 ies_core:iso8601PeriodRepresentation rdfs:label "iso8601 period representation" . 
 ies_core:iso8601PeriodRepresentation dcterms:identifier "{75DBF1EE-2C1F-4131-95E2-1D476A1EAE31}" . 
-ies_core:iso8601PeriodRepresentation rdfs:comment """A ISO8601 datetime that represents the ParticularPeriod. 
+ies_core:iso8601PeriodRepresentation rdfs:comment """An ISO 8601 datetime that represents the ParticularPeriod. 
 
 This representation is also encoded in the URI of the period, this is an additional required attribute to enable querying by dateTime and SPARQL temporal operations. The literal string shall be encoded in UTC (Coordinated Universal Time) but unlike the URI, it must be punctuated. For example: \"2007-01-18T15:30:00\"""" . 
 ies_core:iso8601PeriodRepresentation rdfs:domain ies_core:ParticularPeriod . 
@@ -789,7 +790,7 @@ ies_core:LivingSystem rdfs:subClassOf ies_core:System .
 ies_core:Measure rdf:type rdfs:Class . 
 ies_core:Measure rdfs:label "Measure" . 
 ies_core:Measure dcterms:identifier "{39C677C9-089D-48ea-BC7E-DBFC894282CA}" . 
-ies_core:Measure rdfs:comment "An Characteristic which is measurable on a scale" . 
+ies_core:Measure rdfs:comment "A Characteristic which is measurable on a scale" . 
 ies_core:Measure rdfs:subClassOf ies_core:Characteristic . 
 ies_core:Meeting rdf:type rdfs:Class . 
 ies_core:Meeting rdfs:label "Meeting" . 
@@ -822,7 +823,7 @@ ies_core:Name dcterms:identifier "{53E385F5-19E0-431a-970F-E49F3F6E6680}" .
 ies_core:Name rdfs:comment """A Representation that is used to refer to something, usually in context of a NamingScheme.
 
 Examples:
-\"Michael Caine\"  - stage name for Maurice Micklewhite""" . 
+\"Michael Caine\" - stage name for Maurice Micklewhite""" . 
 ies_core:Name rdfs:subClassOf ies_core:SetOfCharacterStrings . 
 ies_core:Name rdfs:subClassOf ies_core:Representation . 
 ies_core:Name ies_top:powertype ies_core:SetOfNames . 
@@ -921,7 +922,7 @@ ies_core:ParticularPeriod rdfs:subClassOf ies_top:Period .
 ies_core:PartNumber rdf:type skos:Concept . 
 ies_core:PartNumber rdfs:label "Part Number" . 
 ies_core:PartNumber dcterms:identifier "{741940E7-E8C9-4ac5-84D5-587EDF94316A}" . 
-ies_core:PartNumber rdfs:comment "A unique Identifier for the a HumanMadeSystem. Note:  this is different to a serial number which is unique to each HumanMadeSystem." . 
+ies_core:PartNumber rdfs:comment "A unique Identifier for a kind of HumanMadeSystem. Note: this is different from a serial number which is unique to each HumanMadeSystem." . 
 ies_core:PartNumber skos:broader ies_core:Identifier . 
 ies_core:PartOfFacility rdf:type skos:Concept . 
 ies_core:PartOfFacility rdfs:label "Part Of Facility" . 
@@ -931,9 +932,9 @@ ies_core:PartOfFacility skos:broader ies_core:RealEstate .
 ies_core:PartyInCommunication rdf:type rdfs:Class . 
 ies_core:PartyInCommunication rdfs:label "Party In Communication" . 
 ies_core:PartyInCommunication dcterms:identifier "{0B6C41D7-1CBE-4e4d-BF97-71EF8ECC088D}" . 
-ies_core:PartyInCommunication rdfs:comment """An Activity that is part of (usually one end of) a Communication .
+ies_core:PartyInCommunication rdfs:comment """An Activity that is part of (usually one end of) a Communication.
 
-Sometimes, all we know about a PartyInCommunication is their CommunicationsIdentifier (phone number, e-mail address, maybe even just an IP address) so the isIdentifiedBy relationship may be applied to PartyInCommunication""" . 
+Sometimes, all we know about a PartyInCommunication is their Identifier (phone number, e-mail address, maybe even just an IP address) so the isIdentifiedBy relationship may be applied to PartyInCommunication""" . 
 ies_core:PartyInCommunication rdfs:subClassOf ies_core:Activity . 
 ies_core:Person rdf:type rdfs:Class . 
 ies_core:Person rdfs:label "Person" . 
@@ -952,7 +953,7 @@ ies_core:PersonName rdfs:label "Person Name" .
 ies_core:PersonName dcterms:identifier "{7F24585B-F372-4e3b-86C8-C15C702252D7}" . 
 ies_core:PersonName rdfs:comment """A Name used to identify / refer to a Person
 
-Note: this is the full name as known to the organisation managing the NamingScheme. For first names, surnames, etc. use a subtype of PersonName
+Note: this is the full name as known to the organization managing the NamingScheme. For first names, surnames, etc. use a subtype of PersonName
 
 A PersonName may be composed of Surname, GivenName, etc. using the inRepresentation relationship""" . 
 ies_core:PersonName rdfs:subClassOf ies_core:Name . 
@@ -1013,7 +1014,7 @@ ies_core:RecurringTimespan rdfs:subClassOf ies_top:IntermittentTimespan .
 ies_core:RegionalConstituency rdf:type rdfs:Class . 
 ies_core:RegionalConstituency rdfs:label "Regional Constituency" . 
 ies_core:RegionalConstituency dcterms:identifier "{DE6B8201-3FF0-4dba-9B2A-01BB02DC6EC3}" . 
-ies_core:RegionalConstituency rdfs:comment "An Organization of human members associated with a specific place on Earth, forming a unified, spatiotemporally bounded collective actor.  The people can be residing or entitled to reside or vote in a particular place on Earth." . 
+ies_core:RegionalConstituency rdfs:comment "An Organization of human members associated with a specific place on Earth, forming a unified, spatiotemporally bounded collective actor. The people can be residing or entitled to reside or vote in a particular place on Earth." . 
 ies_core:RegionalConstituency rdfs:subClassOf ies_core:Organization . 
 ies_core:RegionOfCountry rdf:type skos:Concept . 
 ies_core:RegionOfCountry rdfs:label "Region Of Country" . 
@@ -1033,7 +1034,7 @@ ies_core:ReligiousOrganization skos:broader ies_core:Organization .
 ies_core:ReplaceableLifespan rdf:type rdfs:Class . 
 ies_core:ReplaceableLifespan rdfs:label "Replaceable Lifespan" . 
 ies_core:ReplaceableLifespan dcterms:identifier "{D71CA01C-58A9-48a5-B92C-589DF7519F47}" . 
-ies_core:ReplaceableLifespan rdfs:comment "A fusion of integral parts that can be installed and uninstalled with its identity  persisting throughout any period of installation or uninstallation. Replaceable lifespans are not inherently integral or dependants of a whole." . 
+ies_core:ReplaceableLifespan rdfs:comment "A fusion of integral parts that can be installed and uninstalled with its identity persisting throughout any period of installation or uninstallation. Replaceable lifespans are not inherently integral or dependants of a whole." . 
 ies_core:ReplaceableLifespan rdfs:subClassOf ies_core:FusionOfIntegralParts . 
 ies_core:Representation rdf:type rdfs:Class . 
 ies_core:Representation rdfs:label "Representation" . 
@@ -1196,7 +1197,7 @@ ies_core:Sex rdfs:subClassOf ies_core:SetOfLivingOrganisms .
 ies_core:Sign rdf:type rdfs:Class . 
 ies_core:Sign rdfs:label "Sign" . 
 ies_core:Sign dcterms:identifier "{0600CEF2-32E9-4cbd-899A-1319379AEBAB}" . 
-ies_core:Sign rdfs:comment "An individual utterance (e.g. a spoken word, a written word, a drawn or printed symbol, etc.) that signify a State - i.e. uttered in order to refer to something" . 
+ies_core:Sign rdfs:comment "An individual utterance (e.g. a spoken word, a written word, a drawn or printed symbol, etc.) that signifies a State - i.e. uttered in order to refer to something" . 
 ies_core:Sign rdfs:subClassOf ies_top:State . 
 ies_core:Sign ies_top:powertype ies_core:SetOfSigns . 
 ies_core:similarState rdf:type owl:ObjectProperty . 
@@ -1245,7 +1246,7 @@ ies_core:System rdf:type rdfs:Class .
 ies_core:System rdfs:label "System" . 
 ies_core:System dcterms:identifier "{A0CF4D1D-294D-41ca-8BAA-B8BC12EFE9B2}" . 
 ies_core:System rdfs:comment """A Fusion of Integral Parts whose constituent states are functionally or causally interdependent, forming an organized whole whose identity depends on the continued interaction of those parts within a shared spatiotemporal extent.
-For example,  a motorized road vehicle - made up of an engine, a chassis and wheels.""" . 
+For example, a motorized road vehicle - made up of an engine, a chassis and wheels.""" . 
 ies_core:System rdfs:subClassOf ies_core:FusionOfIntegralParts . 
 ies_core:Team rdf:type skos:Concept . 
 ies_core:Team rdfs:label "Team" . 
@@ -1329,3 +1330,6 @@ ies_core:WorkOfDocumentation rdfs:subClassOf ies_core:SetOfIndividualDocuments .
 dcterms:source rdfs:subPropertyOf ies_core:isRepresentedAs . 
 geo:Geometry rdfs:subClassOf ies_core:GeodeticPlace . 
 geo:hasGeometry rdfs:subPropertyOf ies_core:hasGeodeticCounterpart . 
+ical:dtend rdfs:domain ies_core:ICalRepresentation . 
+ical:dtstart rdfs:domain ies_core:ICalRepresentation . 
+ical:rrule rdfs:domain ies_core:ICalRepresentation . 

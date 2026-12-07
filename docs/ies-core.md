@@ -390,7 +390,7 @@ There are physical things in the world that are difficult to call out as separat
 
 Most of the time with non-4D approaches, things that are deemed to be the same, are often, in a 4D-sense, just two states of the same whole-life individual or just two identifiers for the same individual. 
 The 4D (extensional) approach gives us a criterion for identifying if two things are genuinely the same - if they occupy precisely the same space at the same time (the same spacetime), they are the SAME THING. Ideally this is reflected in our data, if two things are the same, there should only be one instance. That said, in rare circumstances (usually when data arrives from more than one place), if two things genuinely are the same in a 4D-sense, then, if possible, these should be merged into one, and their original identifiers kept. If not, and when all other approaches are not possible, then the <i>isImproperPartOf</i> property may be used. This relationship is also used when a part is exactly the same as the whole. E.g. A <i>Meeting </i>with a single <i>Attendance </i>part - the attendee's participation is the full spatiotemporal extent of the meeting.
-<i>SimilarUniverseMates</i> captures a specific similarity shared by a small number of states rather than a trait found in a larger proportion of a given population. For example, two persons whole resemble each other. It is important to distinguish a <b>Similarity</b> from a <b>Characteristic</b>. If a property applies to a large population of that type e.g. vehicle color or person hairstyle then that is a Characteristic not a Similarity. States are linked to an instance of <i>SimilarUniverseMates</i> using the <i>similarState</i> property.
+<i>SimilarUniverseMates</i> captures a specific similarity shared by a small number of states rather than a trait found in a larger proportion of a given population. For example, two persons who resemble each other. It is important to distinguish a <b>Similarity</b> from a <b>Characteristic</b>. If a property applies to a large population of that type e.g. vehicle color or person hairstyle then that is a Characteristic not a Similarity. States are linked to an instance of <i>SimilarUniverseMates</i> using the <i>similarState</i> property.
 
 
 ## <a id="deb8172a-8c96-43bc-92f8-4e1d743224fb"></a>Attributes
@@ -952,7 +952,7 @@ In most cases, assess can be identified as either the activity of <i>ContinuousA
 * [Person](#673a1da9-3a5d-4310-9752-f0899f31de5d)
 * [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 
-<i>LifecycleActivity</i> covers the creation, modification and destruction of individual specifically<i> Artefacts</i>. The lifespans of <i>Artefacts</i> are tied to <i>Create</i> and <i>Destroy</i> activities.
+<i>LifecycleActivity</i> covers the creation, modification and destruction of individuals - specifically<i> Artefacts</i>. The lifespans of <i>Artefacts</i> are tied to <i>Create</i> and <i>Destroy</i> activities.
 
 
 ## <a id="d12ccf4d-601b-4ae3-b1bc-b44e8f47c996"></a>All Resources
@@ -973,7 +973,7 @@ A Participation where a State is accessed in an Access.
 A Participation where a PersonOrOrganization has access to a State in an Access.
 
 ### <a id="7d2bc61d-67e3-423f-9cc1-ab4c6fec8551"></a>Account
-An EndToEndActivity that is the collection of all activities that are part of the act of a providing a service between service provider and service consumer.
+An EndToEndActivity that is the collection of all activities that are part of the act of providing a service between service provider and service consumer.
 
 ### <a id="f0a99e8e-b116-4925-a50e-0a024d29fccc"></a>AccountAdminActivity
 An Activity that an Account participates in
@@ -1007,9 +1007,9 @@ An AccountAdminActivity where an Account is modified
 
 
 ### <a id="afb98a78-7f58-4a5a-9cc0-f140811bccd5"></a>aCopyOf
-An rdf:type relationship that asserts a Document is a copy of WorkOfDocumentation
+An rdf:type relationship that asserts an IndividualDocument is a copy of a WorkOfDocumentation
 
-Note: Document instances are individual physical documents whereas WorkOfDocumentation is the general case of a document - e.g. "War and Peace" vs "my copy of War and Peace"
+Note: IndividualDocument instances are individual physical documents whereas WorkOfDocumentation is the general case of a document - e.g. "War and Peace" vs "my copy of War and Peace"
 
 ### <a id="b3358483-a264-4412-9d00-ba82e3752cd7"></a>ActiveParticipation
 A Participation where the participant is "actively" engaged in the Activity.
@@ -1143,7 +1143,7 @@ An ActiveParticipation where an Actor participates in a Create activity as a cre
 An Organization that breaks the law in an organized way.
 
 ### <a id="31b164c8-443c-4457-a4d3-eabed321fd93"></a>DeathState
-A state at the conclusion a LivingOrganism's spatiotemporal extent.
+A state at the conclusion of a LivingOrganism's spatiotemporal extent.
 
 ### <a id="92961cef-34e6-4bcd-a024-1400a08cc003"></a>Department
 An Organization that is part of another Organization - e.g. the finance department of a company.
@@ -1352,7 +1352,7 @@ Note: A similar property is being considered for inclusion in GeoSPARQL. When Ge
 ### <a id="54a8e3be-4b61-4362-92f2-3fb021dcd970"></a>IndividualDocument
 An Artefact that is a written, photographed or drawn representation of thoughts. This might include, but not limited to, formal reports, books, legal instruments. Such documents might exist in a wide variety of forms, both printed and in electronic form.
 
-Note: this is an individual document  - i.e. physical or (rarely) a specific electronic copy (e.g. on a specific hard disk...told you it was rare). In most cases, we refer to the document in general - WorkOfDocumentation 
+Note: this is an individual document - i.e. physical or (rarely) a specific electronic copy (e.g. on a specific hard disk...told you it was rare). In most cases, we refer to the document in general - WorkOfDocumentation 
 
 
 ### <a id="83bc3d7e-2609-473c-8ab8-194c531031ab"></a>IndividualDocumentID
@@ -1400,12 +1400,12 @@ ISO 3166-1 alpha 3 (3-Letter Country Code)
 
 
 ### <a id="098e6261-4d32-475c-8de1-33daa558d478"></a>iso8601DurationRepresentation
-A ISO8601 duration (as xsd:duration) that represents the duration of states within this set. 
+An ISO 8601 duration (as xsd:duration) that represents the duration of states within this set. 
 
 This representation is also encoded in the URI of the SetOfStatesWithParticularDuration, this is an additional required attribute to enable querying by duration and SPARQL temporal operations.
 
 ### <a id="75dbf1ee-2c1f-4131-95e2-1d476a1eae31"></a>iso8601PeriodRepresentation
-A ISO8601 datetime that represents the ParticularPeriod. 
+An ISO 8601 datetime that represents the ParticularPeriod. 
 
 This representation is also encoded in the URI of the period, this is an additional required attribute to enable querying by dateTime and SPARQL temporal operations. The literal string shall be encoded in UTC (Coordinated Universal Time) but unlike the URI, it must be punctuated. For example: "2007-01-18T15:30:00"
 
@@ -1451,7 +1451,7 @@ A State that is a self-sustaining, cellular, and genetically organized spatiotem
 A System that is also a Living Organism, composed of interdependent subsystems that collectively sustain, regulate, and reproduce the organism as a unified spatiotemporal extent.
 
 ### <a id="39c677c9-089d-48ea-bc7e-dbfc894282ca"></a>Measure
-An Characteristic which is measurable on a scale
+A Characteristic which is measurable on a scale
 
 
 ### <a id="d3b045b1-2135-4cec-9a1f-2986d9038ee7"></a>Meeting
@@ -1476,7 +1476,7 @@ An Activity where a State moves from one place to another.
 A Representation that is used to refer to something, usually in context of a NamingScheme.
 
 Examples:
-"Michael Caine"  - stage name for Maurice Micklewhite
+"Michael Caine" - stage name for Maurice Micklewhite
 
 
 ### <a id="a8c23395-92c8-4f26-9b16-e4103d40656c"></a>NamingScheme
@@ -1549,7 +1549,7 @@ December 1944
 
 
 ### <a id="741940e7-e8c9-4ac5-84d5-587edf94316a"></a>PartNumber
-A unique Identifier for the a HumanMadeSystem. Note:  this is different to a serial number which is unique to each HumanMadeSystem.
+A unique Identifier for a kind of HumanMadeSystem. Note: this is different from a serial number which is unique to each HumanMadeSystem.
 
 ### <a id="22ff57c4-8d8e-4dd9-9a13-c1bf545a76b5"></a>PartOfFacility
 RealEstate that is contained within a Facility - e.g. a room, laboratory, floor, etc.
@@ -1557,9 +1557,9 @@ RealEstate that is contained within a Facility - e.g. a room, laboratory, floor,
 
 
 ### <a id="0b6c41d7-1cbe-4e4d-bf97-71ef8ecc088d"></a>PartyInCommunication
-An Activity that is part of (usually one end of) a Communication .
+An Activity that is part of (usually one end of) a Communication.
 
-Sometimes, all we know about a PartyInCommunication is their CommunicationsIdentifier (phone number, e-mail address, maybe even just an IP address) so the isIdentifiedBy relationship may be applied to PartyInCommunication
+Sometimes, all we know about a PartyInCommunication is their Identifier (phone number, e-mail address, maybe even just an IP address) so the isIdentifiedBy relationship may be applied to PartyInCommunication
 
 
 ### <a id="673a1da9-3a5d-4310-9752-f0899f31de5d"></a>Person
@@ -1571,7 +1571,7 @@ An ActiveParticipation where a Person communicates in a PartyInCommunication.
 ### <a id="7f24585b-f372-4e3b-86c8-c15c702252d7"></a>PersonName
 A Name used to identify / refer to a Person
 
-Note: this is the full name as known to the organisation managing the NamingScheme. For first names, surnames, etc. use a subtype of PersonName
+Note: this is the full name as known to the organization managing the NamingScheme. For first names, surnames, etc. use a subtype of PersonName
 
 A PersonName may be composed of Surname, GivenName, etc. using the inRepresentation relationship
 
@@ -1614,7 +1614,7 @@ A Participation where a PersonOrOrganization recognizes the right in an Entitlem
 An IntermittentTimespan made up of regularly recurring timespans - e.g. every Tuesday from 28 August 2018 to 2 October 2018. The recurrence is described by an ICalRepresentation, and the whole is bounded by a start and an end ParticularPeriod.
 
 ### <a id="de6b8201-3ff0-4dba-9b2a-01bb02dc6ec3"></a>RegionalConstituency
-An Organization of human members associated with a specific place on Earth, forming a unified, spatiotemporally bounded collective actor.  The people can be residing or entitled to reside or vote in a particular place on Earth.
+An Organization of human members associated with a specific place on Earth, forming a unified, spatiotemporally bounded collective actor. The people can be residing or entitled to reside or vote in a particular place on Earth.
 
 
 ### <a id="eb604fc5-9503-4dcb-aa73-e88eab5aad0d"></a>RegionOfCountry
@@ -1627,7 +1627,7 @@ An Organization made up of all the people who share the same religious belief. A
 An Organization formed around a particular religious belief.
 
 ### <a id="d71ca01c-58a9-48a5-b92c-589df7519f47"></a>ReplaceableLifespan
-A fusion of integral parts that can be installed and uninstalled with its identity  persisting throughout any period of installation or uninstallation. Replaceable lifespans are not inherently integral or dependants of a whole.
+A fusion of integral parts that can be installed and uninstalled with its identity persisting throughout any period of installation or uninstallation. Replaceable lifespans are not inherently integral or dependants of a whole.
 
 ### <a id="a4a8f4f5-edc5-48a9-a926-024a25801f5f"></a>Representation
 A SetOfSigns that symbolize or refer to other <i>Things.</i> Examples: 
@@ -1740,7 +1740,7 @@ An instance of this is a set of living organisms which share the same sex.
 
 
 ### <a id="0600cef2-32e9-4cbd-899a-1319379aebab"></a>Sign
-An individual utterance (e.g. a spoken word, a written word, a drawn or printed symbol, etc.) that signify a State - i.e. uttered in order to refer to something
+An individual utterance (e.g. a spoken word, a written word, a drawn or printed symbol, etc.) that signifies a State - i.e. uttered in order to refer to something
 
 ### <a id="d145d3ef-5d69-4ecd-97ba-47dabd663bb5"></a>similarState
 An rdf:type relationship that asserts a State is a member of a SimilarUniverseMates - i.e. it is similar to the other members.
@@ -1770,7 +1770,7 @@ A surname will often be applied to a State of the Person, as names tend to chang
 
 ### <a id="a0cf4d1d-294d-41ca-8baa-b8bc12efe9b2"></a>System
 A Fusion of Integral Parts whose constituent states are functionally or causally interdependent, forming an organized whole whose identity depends on the continued interaction of those parts within a shared spatiotemporal extent.
-For example,  a motorized road vehicle - made up of an engine, a chassis and wheels.
+For example, a motorized road vehicle - made up of an engine, a chassis and wheels.
 
 
 ### <a id="1ee0fdbc-cd86-4bc7-bc55-8c7840593bff"></a>Team
