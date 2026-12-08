@@ -1,4 +1,4 @@
-[back to readme](README.md)
+[back to readme](../README.md)
 
 Crown Copyright (c) 2026
 # <img src="../assets/images/IES-logo-dark.png" alt="IES Logo" width="50" align="absmiddle"> Core
@@ -26,12 +26,12 @@ Crown Copyright (c) 2026
     * [Location](#9af0242c-d01a-44de-a965-cd93454b4e7f)
     * [Document](#e92412a1-25ed-4292-b471-da70de7ed415)
     * [Ticket](#47ba2ddf-565b-41e1-9387-514f930a6237)
-* [System](#System)
+* [System](#7782e49b-2f99-4ecd-9004-edee21511b5e)
     * [Person](#4f034e11-1204-44ad-9aec-964a5606aed9)
     * [Organization](#ee1b43fc-5dc3-4d3e-89c5-823796afb292)
     * [Vehicle](#6bac87b0-55e0-4007-8ad3-581d71535af7)
     * [Information Processing System](#b94dd74f-76c9-42dd-924f-a4ea6a67721a)
-* [Activity](#Activity)
+* [Activity](#f3f615f8-6a4e-40c2-877f-64cb00106225)
     * [Communication and Attendance](#5948de5e-2ae1-40d7-8e86-1b834b13c3f2)
     * [Account](#4a863e14-82df-4fa0-bc71-b827e830b362)
     * [Presence](#20b67908-c35f-4716-8357-9c769f908710)
@@ -43,7 +43,7 @@ Crown Copyright (c) 2026
     * [Assessment](#9871bdeb-c2f2-4e9f-bd30-b476fca46bf0)
     * [Access](#230d023f-7c2e-48ab-9de5-4788e484dba1)
     * [Lifecycle](#bcfbc5c8-7d3d-47d8-a13a-d810975bbf3d)
-* [All Resources](#ies_core)
+* [All Resources](#d12ccf4d-601b-4ae3-b1bc-b44e8f47c996)
 ## <a id="9f186615-53a2-4a74-ac80-e53c1c9a001d"></a>Core Overview
 ![Core Overview Diagram](diagrams/UML_ID_9F186615_53A2_4a74_AC80_E53C1C9A001D.png)
 
@@ -57,21 +57,21 @@ Crown Copyright (c) 2026
 * [GeodeticPlace](#d582e991-d08e-4a36-b98d-45a51013fb36)
 * [HumanMadeSystem](#f6b05d87-5fd9-437d-b2b2-366407489912)
 * [Installed](#9f9982b7-12c3-432a-b5cc-0195eb5708b1)
-* [IntermittentTimespan](#ed41858d-a919-4e57-9c60-e2333556c826)
+* [IntermittentTimespan](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#ed41858d-a919-4e57-9c60-e2333556c826) (ies-top)
 * [LivingOrganism](#a2c20353-f683-4d31-a7dd-455813527f4b)
 * [LivingSystem](#35ca2c27-e7a2-465a-b529-ab9afbb1b25c)
 * [Participation](#b47636e7-e6c4-456f-b755-8ad164240a33)
 * [ParticularPeriod](#244a8229-b9b1-4a12-9d19-aa0eb090397e)
-* [Period](#d77a3301-53bb-4820-a86a-f7c6a0d4c9a4)
+* [Period](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#d77a3301-53bb-4820-a86a-f7c6a0d4c9a4) (ies-top)
 * [PlaceOnEarth](#55e04625-48ec-4b77-8150-4c8324594ad5)
 * [RecurringTimespan](#6b68585b-ab19-48a0-8254-1d6768f88833)
 * [ReplaceableLifespan](#d71ca01c-58a9-48a5-b92c-589df7519f47)
 * [Sign](#0600cef2-32e9-4cbd-899a-1319379aebab)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 * [System](#a0cf4d1d-294d-41ca-8baa-b8bc12efe9b2)
-* [Timespan](#b9900e87-e85c-4378-8afe-d3a5ef0168a0)
+* [Timespan](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#b9900e87-e85c-4378-8afe-d3a5ef0168a0) (ies-top)
 
-IES-Core is built upon IES-Top providing a common foundational layer of patterns and concepts useful for expressing information in all manner of domains. Patterns such as Activities, Systems, Characteristics and Representations. This also includes lower-level concepts like Persons, Locations etc. Core is the mid-level ontology which will be the replacement of the top layers of IES4. Domain specific ontologies are expected to be built upon IES-Core.
+IES-Core is built upon IES-Top providing a common foundational layer of patterns and concepts useful for expressing information in all manner of domains. Patterns such as Activities, Systems, Characteristics and Representations. This also includes lower-level concepts like Persons, Vehicles etc. Core is the mid-level ontology which will be the replacement of the top layers of IES4. Domain specific ontologies are expected to be built upon IES-Core.
 
 IES-Core extends IES-Top into 3 major ways.
 <ol>
@@ -87,17 +87,17 @@ IES-Core extends IES-Top into 3 major ways.
 
 * [Actor](#91dc289a-74a8-40b9-b737-feaa7424bc6c)
 * [Artefact](#221ba44e-7562-4b00-bb1d-7c246d738fe1)
-* [isPartOf](#b51571e4-8ac5-4387-bb47-ab110e15f586)
-* [isTemporalPartOf](#91245399-d5d7-4ad7-a8da-c0db2f9e4332)
+* [isPartOf](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#b51571e4-8ac5-4387-bb47-ab110e15f586) (ies-top)
+* [isTemporalPartOf](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#91245399-d5d7-4ad7-a8da-c0db2f9e4332) (ies-top)
 * [LivingOrganism](#a2c20353-f683-4d31-a7dd-455813527f4b)
 * [LivingSystem](#35ca2c27-e7a2-465a-b529-ab9afbb1b25c)
 * [ParticularPeriod](#244a8229-b9b1-4a12-9d19-aa0eb090397e)
-* [Period](#d77a3301-53bb-4820-a86a-f7c6a0d4c9a4)
+* [Period](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#d77a3301-53bb-4820-a86a-f7c6a0d4c9a4) (ies-top)
 * [Person](#673a1da9-3a5d-4310-9752-f0899f31de5d)
 * [PersonOrOrganization](#cc6c3605-ccf7-4f23-af4c-0be46f1fb5f5)
 * [PlaceOnEarth](#55e04625-48ec-4b77-8150-4c8324594ad5)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
-* [Timespan](#b9900e87-e85c-4378-8afe-d3a5ef0168a0)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
+* [Timespan](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#b9900e87-e85c-4378-8afe-d3a5ef0168a0) (ies-top)
 
 Because IES is a 4D ontology, it treats time and space - in fact, spacetime - in a unified way. If something happens entirely within a location, it is part of that location. If a person walks through a location, there is a temporal chunk of them that is part of that location. Similarly, if something happens in a particular period of time, it is part of that period of time. Everything we describe about physical entities use <i>State</i>, whether referring to properties that span an entire lifetime (e.g., a person's ethnicity) or to a brief interval (e.g., the color of their hair when they dyed it in teenhood). In IES-Core we call out whole-life states using specific subtypes of <i>State</i> like <i>Person</i> and <i>Vehicle</i>. They themselves are made up of many states, each representing a temporal part of the whole. 
 In the example presented here, we articulate three different locations in Fred's life. These are three temporal parts of Fred - i.e. a different point in his life. The complete, lifelong Fred is represented by an instance of <i>Person</i>, while his three temporal parts are represented by <i>States</i>. In IES4 these would have been instances of <i>PersonState</i>, but IES-Core simplifies this: the relationship to the whole (a Person, in this case) implies the specific type of state (PersonState).
@@ -116,13 +116,13 @@ In the example presented here, we articulate three different locations in Fred's
 * [DeathState](#31b164c8-443c-4457-a4d3-eabed321fd93)
 * [Departure](#9d283645-51ed-46ad-8cc5-284c372fcf12)
 * [Destroyed](#a9ee8f29-2561-4b09-aec0-142de9beb778)
-* [isAFinishOf](#291c902a-0cac-467e-9c3a-ad8ee537cb3d)
-* [isAStartOf](#c939a967-d8a7-4a4b-bac3-ca1631a54b82)
-* [isPartOf](#b51571e4-8ac5-4387-bb47-ab110e15f586)
-* [isTemporalPartOf](#91245399-d5d7-4ad7-a8da-c0db2f9e4332)
+* [isAFinishOf](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#291c902a-0cac-467e-9c3a-ad8ee537cb3d) (ies-top)
+* [isAStartOf](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#c939a967-d8a7-4a4b-bac3-ca1631a54b82) (ies-top)
+* [isPartOf](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#b51571e4-8ac5-4387-bb47-ab110e15f586) (ies-top)
+* [isTemporalPartOf](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#91245399-d5d7-4ad7-a8da-c0db2f9e4332) (ies-top)
 * [LivingOrganism](#a2c20353-f683-4d31-a7dd-455813527f4b)
 * [Participation](#b47636e7-e6c4-456f-b755-8ad164240a33)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 
 The starts and ends of an individual are special temporal parts of that individual. They are the portions of that individual that exist at its start and at its finish. These are temporal parts that relate to the whole using special forms of the <i>isTemporalPartOf</i> property - <i>isAStartOf</i> or and <i>isAFinishOf</i>. The naming of these relations - implying that they are one of many, is deliberate. From a 4D perspective a single entity can have multiple intervals that mark its beginning - for example Birth and Childhood are well understood starts of a person. Likewise, same goes for ends. While a person's life is considered at its end at death, we may also speak of an ending in terms of adulthood but equally or, sadly, in some cases, childhood or even at birth.
 Generally, the temporal part which is either the start or end of a state is itself an instance of <i>State</i>, however there are special start states and end states we call out. They include <i>BirthState</i> and <i>DeathState</i> for <i>LivingOrganisms</i> like <i>Person</i>; <i>Departure</i> and <i>Arrival</i> for bounding the start and end of a moving individual (see Movement for more details) and; <i>Created</i> and <i>Destroyed</i> which is common for human-made individuals (<i>Artefacts</i>). <i>Created</i> and <i>Destroyed</i> states also are complimented by the Activities of <i>Create</i> and <i>Destroy</i> and allows the articulation of who was involved in the creation or destruction (see Lifecycle for more details).
@@ -135,33 +135,33 @@ The use of the <i>isAStartOf</i> and <i>isAFinishOf</i> relations in combination
 
 * [ArbitraryPeriod](#76f0e234-ca6e-40b7-905e-8d5c30f24209)
 * [attribute](#4ac55554-9e8c-43a4-baf8-5cc912a6be07)
-* [couple](#85feafd9-50a0-42ea-9cc7-8dc7b055f47b)
+* [couple](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#85feafd9-50a0-42ea-9cc7-8dc7b055f47b) (ies-top)
 * [duration](#482f061e-4262-40f8-87b9-b099d9ac7f7b)
 * [endBoundOfSet](#20732e8a-a42b-4cf5-be38-c005a2be6b46)
 * [hasICalRepresentation](#f624db5f-59ec-437f-97b2-e52a0306e074)
 * [ICalRepresentation](#fb6ffbda-2dac-4524-920f-16d6bd69e109)
-* [IntermittentTimespan](#ed41858d-a919-4e57-9c60-e2333556c826)
-* [isAFinishOf](#291c902a-0cac-467e-9c3a-ad8ee537cb3d)
-* [isAStartOf](#c939a967-d8a7-4a4b-bac3-ca1631a54b82)
+* [IntermittentTimespan](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#ed41858d-a919-4e57-9c60-e2333556c826) (ies-top)
+* [isAFinishOf](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#291c902a-0cac-467e-9c3a-ad8ee537cb3d) (ies-top)
+* [isAStartOf](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#c939a967-d8a7-4a4b-bac3-ca1631a54b82) (ies-top)
 * [iso8601DurationRepresentation](#098e6261-4d32-475c-8de1-33daa558d478)
 * [iso8601PeriodRepresentation](#75dbf1ee-2c1f-4131-95e2-1d476a1eae31)
-* [isPartOf](#b51571e4-8ac5-4387-bb47-ab110e15f586)
+* [isPartOf](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#b51571e4-8ac5-4387-bb47-ab110e15f586) (ies-top)
 * [isRepresentedAs](#37400026-3e6b-4960-a8e8-832c55ddb10f)
-* [isTemporalPartOf](#91245399-d5d7-4ad7-a8da-c0db2f9e4332)
+* [isTemporalPartOf](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#91245399-d5d7-4ad7-a8da-c0db2f9e4332) (ies-top)
 * [ParticularPeriod](#244a8229-b9b1-4a12-9d19-aa0eb090397e)
-* [Period](#d77a3301-53bb-4820-a86a-f7c6a0d4c9a4)
+* [Period](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#d77a3301-53bb-4820-a86a-f7c6a0d4c9a4) (ies-top)
 * [RecurringTimespan](#6b68585b-ab19-48a0-8254-1d6768f88833)
 * [Representation](#a4a8f4f5-edc5-48a9-a926-024a25801f5f)
-* [SelfConnectedState](#40eb16bc-a0c9-4d17-bce2-e94c8d4249f1)
-* [SelfDisconnectedState](#0c7b7816-2469-49a3-bb1b-215591f1bf60)
-* [SetOfStates](#e25c3b00-4ca3-40f4-9443-15c9dc4ee972)
+* [SelfConnectedState](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#40eb16bc-a0c9-4d17-bce2-e94c8d4249f1) (ies-top)
+* [SelfDisconnectedState](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#0c7b7816-2469-49a3-bb1b-215591f1bf60) (ies-top)
+* [SetOfStates](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#e25c3b00-4ca3-40f4-9443-15c9dc4ee972) (ies-top)
 * [SetOfStatesWithParticularDuration](#0dea64c8-e003-488f-b9e6-a8178fc65be7)
 * [SetOfTimeBoundedStates](#18182b3f-22e3-4682-a4ce-5bd09e6c3c09)
 * [startBoundOfSet](#8343be41-469d-40b8-bff2-1c3b78488d6f)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
-* [TemporallyIntermittentState](#54795bb4-0a44-4837-ad45-2e51ede3dd2f)
-* [TemporallyUninterruptedState](#01fbe830-dc8b-4c9d-8cda-d8d2bfd22dfe)
-* [Timespan](#b9900e87-e85c-4378-8afe-d3a5ef0168a0)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
+* [TemporallyIntermittentState](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#54795bb4-0a44-4837-ad45-2e51ede3dd2f) (ies-top)
+* [TemporallyUninterruptedState](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#01fbe830-dc8b-4c9d-8cda-d8d2bfd22dfe) (ies-top)
+* [Timespan](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#b9900e87-e85c-4378-8afe-d3a5ef0168a0) (ies-top)
 
 The big advantage to a 4D ontology is that time is treated the same way as space. This allows complex temporal logic information to be expressed using very simple constructs. <i>Timespans </i>are treated like any other state -e.g. assembled with <i>isPartOf </i>relationships. Technically, <i>Timespans </i>only differ from other states in that they are all of the universe during a time interval, or put another way, temporal parts of the universe.
 <i>Timespans </i>come in two major forms, continuous, uninterrupted stretches of time known as <i>Periods</i> and interrupted or gappy timespans which are known as <i>IntermittentTimespans</i>.
@@ -196,22 +196,22 @@ For querying, the attribute <i>iso8601DurationRepresentation </i>must also be pr
 
 * [Activity](#443e9eac-efa7-4a34-8299-27822a193d5d)
 * [CoLocation](#57160f30-618c-4b30-b817-be952b309052)
-* [couple](#85feafd9-50a0-42ea-9cc7-8dc7b055f47b)
+* [couple](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#85feafd9-50a0-42ea-9cc7-8dc7b055f47b) (ies-top)
 * [EndToEndActivity](#a72bc26a-54e4-4531-924e-9d2508ee358b)
 * [FusionOfIntegralParts](#519227c7-5c84-4ae0-8e44-b6eeb29e4f58)
 * [hasTheme](#e6fd0971-b0ef-48ec-a6a0-d0edb0e0c3ab)
 * [HumanMadeSystem](#f6b05d87-5fd9-437d-b2b2-366407489912)
 * [Installed](#9f9982b7-12c3-432a-b5cc-0195eb5708b1)
-* [isPartOf](#b51571e4-8ac5-4387-bb47-ab110e15f586)
-* [isTemporalPartOf](#91245399-d5d7-4ad7-a8da-c0db2f9e4332)
+* [isPartOf](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#b51571e4-8ac5-4387-bb47-ab110e15f586) (ies-top)
+* [isTemporalPartOf](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#91245399-d5d7-4ad7-a8da-c0db2f9e4332) (ies-top)
 * [LivingSystem](#35ca2c27-e7a2-465a-b529-ab9afbb1b25c)
 * [Participation](#b47636e7-e6c4-456f-b755-8ad164240a33)
 * [PlaceOnEarth](#55e04625-48ec-4b77-8150-4c8324594ad5)
-* [RegularSpacetimeExtent](#dcb3f671-0fa3-4de6-b037-a011c432a087)
+* [RegularSpacetimeExtent](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#dcb3f671-0fa3-4de6-b037-a011c432a087) (ies-top)
 * [ReplaceableLifespan](#d71ca01c-58a9-48a5-b92c-589df7519f47)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 * [System](#a0cf4d1d-294d-41ca-8baa-b8bc12efe9b2)
-* [Thing](#27c6bcf1-9ffe-4172-ac2c-e32653b43014)
+* [Thing](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#27c6bcf1-9ffe-4172-ac2c-e32653b43014) (ies-top)
 
 Activities and systems are treated in IES-Core as fusions (or the sum of) other states (<i>FusionOfIntegralParts</i>). 
 In the case of <i>Activity </i>(<i>Event</i> in IES4), these are incidents in the world that are of interest e.g. business meetings, telephone calls, acts of war. They are the sum of temporal parts participating in the <i>Activity</i>, which we call out as a special form of <i>State</i> called <i>Participation</i>.
@@ -226,8 +226,7 @@ In IES-Core, we instantiate this enduring, replaceable lifespan as both a <i>Rep
 ### IES elements in this diagram:
 
 * [category](#fb9df2ee-cbeb-4bf5-abd4-34405dc3bc52)
-* [RoadVehicle](#fe0b01e3-c6cf-4dd8-9763-6fd4af05ed9c)
-* [Thing](#27c6bcf1-9ffe-4172-ac2c-e32653b43014)
+* [Thing](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#27c6bcf1-9ffe-4172-ac2c-e32653b43014) (ies-top)
 * [Vehicle](#2a33309a-f899-469f-8133-db01cfdb5e68)
 
 As with the previous version of IES, IES-Core allows the model to be extended to incorporate new concepts. IES4 allowed the extension of the ontology using RDF Schema which saw users add new classes or properties using subtypes of those found in IES4. The drawback of this approach was that data consumers needed to know the specification of each custom extension or, the data producer was obliged to instantiate instances as both a class/property in IES4 and a class in their extension.
@@ -255,27 +254,27 @@ This regime minimizes the burden on data consumers - regardless of any custom SK
 
 * [attribute](#4ac55554-9e8c-43a4-baf8-5cc912a6be07)
 * [CharacterString](#f3b474cb-755e-4062-a714-f55b01e54924)
-* [couple](#85feafd9-50a0-42ea-9cc7-8dc7b055f47b)
+* [couple](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#85feafd9-50a0-42ea-9cc7-8dc7b055f47b) (ies-top)
 * [hasAssociatedRepresentation](#9c14da25-c1a8-456e-aea9-37ea1c6e01ac)
 * [inLanguage](#9881a5a7-ec98-461f-a1a3-b7e2b2cfbd7d)
 * [inRepresentation](#79f72fb1-6350-4761-96c8-f6d1358566f6)
 * [isRepresentedAs](#37400026-3e6b-4960-a8e8-832c55ddb10f)
 * [Language](#33330343-4547-4cf1-9277-f2eb5548724f)
-* [RegularSpacetimeExtent](#dcb3f671-0fa3-4de6-b037-a011c432a087)
+* [RegularSpacetimeExtent](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#dcb3f671-0fa3-4de6-b037-a011c432a087) (ies-top)
 * [Representation](#a4a8f4f5-edc5-48a9-a926-024a25801f5f)
 * [RepresentationScheme](#f014d221-b422-4776-bffa-21d53afde0c6)
 * [representationValue](#344e42f1-2ac3-4fe8-bf30-c78285944484)
 * [SetOfCharacterStrings](#fec11cc7-b62f-42fc-806b-c45c2d026021)
-* [SetOfRegularSpacetimeExtents](#0c4a5ca9-a706-4653-ab55-69d2fcab0d23)
+* [SetOfRegularSpacetimeExtents](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#0c4a5ca9-a706-4653-ab55-69d2fcab0d23) (ies-top)
 * [SetOfRepresentations](#7814f7f3-b1f9-4bee-a35d-82eff80d1f3c)
-* [SetOfSetOfRegularSpacetimeExtents](#33a6e9f9-54b5-4045-8733-ce821d972c6f)
+* [SetOfSetOfRegularSpacetimeExtents](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#33a6e9f9-54b5-4045-8733-ce821d972c6f) (ies-top)
 * [SetOfSetOfSigns](#bb9fd5e2-98d1-4690-b8c8-08796fdae208)
-* [SetOfSetOfStates](#44a34647-ea2f-4635-8dd4-9e48008a85af)
+* [SetOfSetOfStates](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#44a34647-ea2f-4635-8dd4-9e48008a85af) (ies-top)
 * [SetOfSigns](#4e054f55-b874-4f4d-b5f3-30963d987a3e)
-* [SetOfStates](#e25c3b00-4ca3-40f4-9443-15c9dc4ee972)
+* [SetOfStates](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#e25c3b00-4ca3-40f4-9443-15c9dc4ee972) (ies-top)
 * [Sign](#0600cef2-32e9-4cbd-899a-1319379aebab)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
-* [Thing](#27c6bcf1-9ffe-4172-ac2c-e32653b43014)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
+* [Thing](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#27c6bcf1-9ffe-4172-ac2c-e32653b43014) (ies-top)
 
 <i>Signs</i> are <i>States</i> that symbolize or refer to other <i>Things</i>. They can take many forms: a spoken or written word, a drawing, a printed symbol, or any other communicative mark. In most situations we are not concerned with individual instances of a sign. For example, no single occurrence of the word "IES" in this document, on its own represents the IES ontology. Rather, any occurrences -whether printed on paper, scribbled in a notebook, or stored digitally, conveys the reference. For this reason, the use of SetOfSigns, or more specifically Representations are more useful. An exception might be a specific, unique sign (for example, graffiti on a particular vehicle) where that single occurrence is significant. This differentiation between individual instances of a sign and the collection is useful in regards to documents (See Document for more details).
 Sometimes it is important to establish arbitrary categories of Representation - such as "pictures of kittens" or "educational films". A <i>SetOfRepresentations</i> can be used to collect together all Representations of similar content.
@@ -286,8 +285,8 @@ Sometimes it is important to establish arbitrary categories of Representation - 
 ### IES elements in this diagram:
 
 * [attribute](#4ac55554-9e8c-43a4-baf8-5cc912a6be07)
-* [couple](#85feafd9-50a0-42ea-9cc7-8dc7b055f47b)
-* [Extent](#7f27c6ff-b0db-4267-8513-cd77b1dfc36e)
+* [couple](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#85feafd9-50a0-42ea-9cc7-8dc7b055f47b) (ies-top)
+* [Extent](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#7f27c6ff-b0db-4267-8513-cd77b1dfc36e) (ies-top)
 * [hasName](#d6ae651c-2252-47ff-85b9-848d14a8ab26)
 * [Identifier](#4357d08f-93d3-4e09-b816-df7226360339)
 * [InformationProcessingSystem](#b0166f18-6edd-4ec3-bfe2-f19db449e5c1)
@@ -297,7 +296,7 @@ Sometimes it is important to establish arbitrary categories of Representation - 
 * [Name](#53e385f5-19e0-431a-970f-e49f3f6e6680)
 * [NamingScheme](#a8c23395-92c8-4f26-9b16-e4103d40656c)
 * [PersonOrOrganization](#cc6c3605-ccf7-4f23-af4c-0be46f1fb5f5)
-* [RegularSpacetimeExtent](#dcb3f671-0fa3-4de6-b037-a011c432a087)
+* [RegularSpacetimeExtent](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#dcb3f671-0fa3-4de6-b037-a011c432a087) (ies-top)
 * [Representation](#a4a8f4f5-edc5-48a9-a926-024a25801f5f)
 * [RepresentationScheme](#f014d221-b422-4776-bffa-21d53afde0c6)
 * [representationValue](#344e42f1-2ac3-4fe8-bf30-c78285944484)
@@ -306,9 +305,9 @@ Sometimes it is important to establish arbitrary categories of Representation - 
 * [SetOfCharacterStrings](#fec11cc7-b62f-42fc-806b-c45c2d026021)
 * [SetOfNames](#49585484-74e3-4ce1-98e3-12cc89379a35)
 * [SetOfRepresentations](#7814f7f3-b1f9-4bee-a35d-82eff80d1f3c)
-* [SpacetimeExtent](#77bb5948-c5bf-4cc2-b6dc-b7ffe413adf5)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
-* [Thing](#27c6bcf1-9ffe-4172-ac2c-e32653b43014)
+* [SpacetimeExtent](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#77bb5948-c5bf-4cc2-b6dc-b7ffe413adf5) (ies-top)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
+* [Thing](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#27c6bcf1-9ffe-4172-ac2c-e32653b43014) (ies-top)
 
 One of the most common uses of <i>Representations</i> in the world are <i>Names</i> and <i>Identifiers</i>. IES allows for multiple Names and Identifiers to be assigned to any given <i>Thing</i>.
 Names and Identifiers belong to <i>NamingSchemes</i> - this allows us to give context when a <i>Thing </i>has more than one <i>Name</i> or <i>Identifier</i>.
@@ -322,17 +321,17 @@ Names and Identifiers belong to <i>NamingSchemes</i> - this allows us to give co
 * [allHaveCharacteristic](#c17aaa45-7699-42c1-86d3-2ad01d0209ba)
 * [Characteristic](#2085ee5c-09ce-4467-bc60-5bb5c7af4f02)
 * [Color](#2fe15680-2107-4262-8c83-5ddd4be22312)
-* [couple](#85feafd9-50a0-42ea-9cc7-8dc7b055f47b)
-* [Extent](#7f27c6ff-b0db-4267-8513-cd77b1dfc36e)
+* [couple](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#85feafd9-50a0-42ea-9cc7-8dc7b055f47b) (ies-top)
+* [Extent](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#7f27c6ff-b0db-4267-8513-cd77b1dfc36e) (ies-top)
 * [hasCharacteristic](#b7999e75-fa09-441a-b62d-b9bc3a97cf85)
 * [hasQuantity](#6f9353e2-2cfa-4017-a2af-3359ad131039)
 * [isRepresentedAs](#37400026-3e6b-4960-a8e8-832c55ddb10f)
 * [Measure](#39c677c9-089d-48ea-bc7e-dbfc894282ca)
-* [RegularSpacetimeExtent](#dcb3f671-0fa3-4de6-b037-a011c432a087)
+* [RegularSpacetimeExtent](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#dcb3f671-0fa3-4de6-b037-a011c432a087) (ies-top)
 * [Representation](#a4a8f4f5-edc5-48a9-a926-024a25801f5f)
-* [SetOfRegularSpacetimeExtents](#0c4a5ca9-a706-4653-ab55-69d2fcab0d23)
-* [SpacetimeExtent](#77bb5948-c5bf-4cc2-b6dc-b7ffe413adf5)
-* [Thing](#27c6bcf1-9ffe-4172-ac2c-e32653b43014)
+* [SetOfRegularSpacetimeExtents](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#0c4a5ca9-a706-4653-ab55-69d2fcab0d23) (ies-top)
+* [SpacetimeExtent](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#77bb5948-c5bf-4cc2-b6dc-b7ffe413adf5) (ies-top)
+* [Thing](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#27c6bcf1-9ffe-4172-ac2c-e32653b43014) (ies-top)
 
 Characteristics are used to articulate properties of a <i>RegularSpacetimeExtent </i>that are qualitative or quantitative, the latter being a <i>Measure</i>. IES-Core adopts the QUDT ontology to model specific measures, measure ranges and associated units. 
 Because QUDT is highly flexible, IES-Core mandates a more explicit modelling pattern in which the property being measured (<i>qudt:Quantity </i>and its<i> qudt:QuantityKind</i>) is separate from its value (<i>qudt:QuantityValue</i>). This allows for the same measure to have more than one value with different units of measure (e.g. 1kg and 2.2lbs).
@@ -350,9 +349,9 @@ Characteristics and measures can be applied to a <i>RegularSpacetimeExtent</i> a
 * [isDisposedTo](#6cedcd94-0f0c-4407-a2d0-cb7a0bc91ea2)
 * [LanguageProficiency](#72dabead-12c8-459f-bfba-7dc588c8dfea)
 * [SetOfPersons](#a368032e-957e-46de-adba-535d9062b8e2)
-* [SetOfStates](#e25c3b00-4ca3-40f4-9443-15c9dc4ee972)
+* [SetOfStates](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#e25c3b00-4ca3-40f4-9443-15c9dc4ee972) (ies-top)
 * [Skill](#90de0c27-8ee7-4e15-92a5-031319613db5)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 * [Tendency](#6580ef28-1512-4ed7-b321-75e5ecea670a)
 
 A disposition is about a state's capability or tendency to do something or to exhibit a property. It may be that the state has never actually done the thing it is capable of (<i>Capability</i>) - e.g. an aircraft capable of Mach 2 but that has not yet flown that fast. Similarly, a person may have a <i>Tendency</i> towards violence based just on what they say and threaten to do but may not have been violent.
@@ -364,11 +363,11 @@ Dispositions are managed in IES-Core using <i>Disposition</i> -a set that collec
 ### IES elements in this diagram:
 
 * [attribute](#4ac55554-9e8c-43a4-baf8-5cc912a6be07)
-* [Extent](#7f27c6ff-b0db-4267-8513-cd77b1dfc36e)
+* [Extent](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#7f27c6ff-b0db-4267-8513-cd77b1dfc36e) (ies-top)
 * [finiteMembershipCount](#e2e5cdbf-f48f-4f53-b277-9563af930d3f)
 * [FiniteSetOfExtents](#8df90785-8066-4e37-a8ff-64d4232cf266)
-* [SetOfExtents](#805df273-fd65-4ed5-becb-621f5b16042c)
-* [Stuff](#0f8a7a2e-896c-4b09-afde-f63807bdc767)
+* [SetOfExtents](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#805df273-fd65-4ed5-becb-621f5b16042c) (ies-top)
+* [Stuff](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#0f8a7a2e-896c-4b09-afde-f63807bdc767) (ies-top)
 * [Vehicle](#2a33309a-f899-469f-8133-db01cfdb5e68)
 
 There are times where we want to talk about sets of extents without having to instantiate every individual extent as an instance. Instead, we want to just provide a count of the members of the set e.g. the number of cars in the set parked at Acacia Avenue. Such sets are instances of <i>FiniteSetOfExtents</i> where the count is provided using the attribute <i>finiteMembershipCount.</i>
@@ -381,17 +380,17 @@ There are physical things in the world that are difficult to call out as separat
 
 ### IES elements in this diagram:
 
-* [isImproperPartOf](#a46e9e64-6238-42d3-96ab-e0ab6c532636)
-* [isPartOf](#b51571e4-8ac5-4387-bb47-ab110e15f586)
-* [SetOfStates](#e25c3b00-4ca3-40f4-9443-15c9dc4ee972)
+* [isImproperPartOf](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#a46e9e64-6238-42d3-96ab-e0ab6c532636) (ies-top)
+* [isPartOf](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#b51571e4-8ac5-4387-bb47-ab110e15f586) (ies-top)
+* [SetOfStates](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#e25c3b00-4ca3-40f4-9443-15c9dc4ee972) (ies-top)
 * [SetOfUniverseMates](#3f29e849-d48b-43ad-8d3c-0dfd553e7625)
 * [similarState](#d145d3ef-5d69-4ecd-97ba-47dabd663bb5)
 * [SimilarUniverseMates](#7a24f038-9167-45b3-91c5-7f4ac9729d53)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 
 Most of the time with non-4D approaches, things that are deemed to be the same, are often, in a 4D-sense, just two states of the same whole-life individual or just two identifiers for the same individual. 
 The 4D (extensional) approach gives us a criterion for identifying if two things are genuinely the same - if they occupy precisely the same space at the same time (the same spacetime), they are the SAME THING. Ideally this is reflected in our data, if two things are the same, there should only be one instance. That said, in rare circumstances (usually when data arrives from more than one place), if two things genuinely are the same in a 4D-sense, then, if possible, these should be merged into one, and their original identifiers kept. If not, and when all other approaches are not possible, then the <i>isImproperPartOf</i> property may be used. This relationship is also used when a part is exactly the same as the whole. E.g. A <i>Meeting </i>with a single <i>Attendance </i>part - the attendee's participation is the full spatiotemporal extent of the meeting.
-<i>SimilarUniverseMates</i> captures a specific similarity shared by a small number of states rather than a trait found in a larger proportion of a given population. For example, two persons whole resemble each other. It is important to distinguish a <b>Similarity</b> from a <b>Characteristic</b>. If a property applies to a large population of that type e.g. vehicle color or person hairstyle then that is a Characteristic not a Similarity. States are linked to an instance of <i>SimilarUniverseMates</i> using the <i>similarStates</i> property.
+<i>SimilarUniverseMates</i> captures a specific similarity shared by a small number of states rather than a trait found in a larger proportion of a given population. For example, two persons who resemble each other. It is important to distinguish a <b>Similarity</b> from a <b>Characteristic</b>. If a property applies to a large population of that type e.g. vehicle color or person hairstyle then that is a Characteristic not a Similarity. States are linked to an instance of <i>SimilarUniverseMates</i> using the <i>similarState</i> property.
 
 
 ## <a id="deb8172a-8c96-43bc-92f8-4e1d743224fb"></a>Attributes
@@ -400,7 +399,7 @@ The 4D (extensional) approach gives us a criterion for identifying if two things
 ### IES elements in this diagram:
 
 * [attribute](#4ac55554-9e8c-43a4-baf8-5cc912a6be07)
-* [Thing](#27c6bcf1-9ffe-4172-ac2c-e32653b43014)
+* [Thing](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#27c6bcf1-9ffe-4172-ac2c-e32653b43014) (ies-top)
 
 Attributes can be applied to any <i>Thing</i>.
 
@@ -413,10 +412,10 @@ Attributes are used sparingly in IES-Core and generally serve as convenient shor
 
 ### IES elements in this diagram:
 
-* [couple](#85feafd9-50a0-42ea-9cc7-8dc7b055f47b)
+* [couple](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#85feafd9-50a0-42ea-9cc7-8dc7b055f47b) (ies-top)
 * [isRepresentedAs](#37400026-3e6b-4960-a8e8-832c55ddb10f)
 * [Representation](#a4a8f4f5-edc5-48a9-a926-024a25801f5f)
-* [Thing](#27c6bcf1-9ffe-4172-ac2c-e32653b43014)
+* [Thing](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#27c6bcf1-9ffe-4172-ac2c-e32653b43014) (ies-top)
 
 At times it is important to identify the source of information about a <i>Thing</i> in our data. The key relationship here is <i>isRepresentedAs</i>, from the Representation pattern, which asserts that a <i>Representation</i> (e.g., a document, video, or image) conveys something about a <i>Thing</i>.
 In some cases, however, we need to be more precise - for example, to indicate that a particular <i>Representation</i> is the source of the information about a <i>Thing</i>. To support this, IES-Core adopts the use of the <i>source</i> relation from the DC Terms ontology which we have grounded within the IES-Core ontology as a sub-property of <i>isRepresentedAs.</i>
@@ -433,7 +432,7 @@ Finally,<b><i> </i></b><i>Representations</i> themselves can be organized into l
 * [LivingOrganism](#a2c20353-f683-4d31-a7dd-455813527f4b)
 * [SetOfLivingOrganisms](#d2e0d19c-d606-4a06-8170-c680ec9734ce)
 * [Sex](#310edd2b-0086-4fc7-ba59-46ac001b0ebf)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 
 A <i>LivingOrganism</i> is a state made up of cells, which uses genes and chemistry to sustain itself, requires energy, and evolves over time. The spatiotemporal extent of an instance of a living organism is bound from its <i>BirthState</i> to its <i>DeathState</i>. These states can be used to indicate the location and time of birth and death of a <i>LivingOrganism </i>respectively.
 
@@ -453,7 +452,7 @@ A <i>LivingOrganism</i> is a state made up of cells, which uses genes and chemis
 * [Organization](#e09d8f52-5b28-4ee6-af3a-935467b8dc45)
 * [PartNumber](#741940e7-e8c9-4ac5-84d5-587edf94316a)
 * [SerialNumber](#ae5d82ec-1024-4f49-ad0d-f7cf7486a296)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 
 An <i>Artefact</i> is a human-made state. The activities of their lifecycle from creation to destruction can be articulated using <i>LifecycleActivity</i> (see the Lifecycle pattern). This is useful to articulate the creator(s) or manufacturer(s) of an <i>Artefact</i>.
 
@@ -474,7 +473,7 @@ An <i>Artefact</i> is a human-made state. The activities of their lifecycle from
 * [Identifier](#4357d08f-93d3-4e09-b816-df7226360339)
 * [inCRS](#3ed47126-05ca-461e-bb4f-bd62bfe66cfe)
 * [ISO3166_1Alpha_3](#64a956ae-f567-458a-b64c-9204311970ea)
-* [isPartOf](#b51571e4-8ac5-4387-bb47-ab110e15f586)
+* [isPartOf](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#b51571e4-8ac5-4387-bb47-ab110e15f586) (ies-top)
 * [LineOfAddress](#e26d69e3-1586-4e97-8ba7-bf38db8283ce)
 * [OSGridReference](#72710367-542e-48c1-bf36-e3552f80d6fe)
 * [PartOfFacility](#22ff57c4-8d8e-4dd9-9a13-c1bf545a76b5)
@@ -482,13 +481,13 @@ An <i>Artefact</i> is a human-made state. The activities of their lifecycle from
 * [PostalCode](#5aa9b0b5-3219-4d62-b41a-9f3452c8b831)
 * [RealEstate](#3d107859-1c19-4568-9d2f-2a4f2a9e4650)
 * [RegionOfCountry](#eb604fc5-9503-4dcb-aa73-e88eab5aad0d)
-* [relationshipBetweenStates](#4f36c24c-39a3-472d-94c3-b2bbd48f951f)
-* [relationshipBetweenUniverseMates](#030e8b68-77eb-4013-bd03-33198a229c83)
+* [relationshipBetweenStates](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#4f36c24c-39a3-472d-94c3-b2bbd48f951f) (ies-top)
+* [relationshipBetweenUniverseMates](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#030e8b68-77eb-4013-bd03-33198a229c83) (ies-top)
 * [RoomNumber](#327f0797-a422-4456-806c-5aaa1e954f29)
 * [SetOfCRSPlaces](#09d717ce-d867-424f-ab02-906723e41f82)
 * [SetOfGeodeticPlaces](#4af4cc56-f44f-4578-939c-0df62e3027ae)
-* [SetOfStates](#e25c3b00-4ca3-40f4-9443-15c9dc4ee972)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
+* [SetOfStates](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#e25c3b00-4ca3-40f4-9443-15c9dc4ee972) (ies-top)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 * [TOID](#36d10e0e-9301-4295-ad6d-16ef5f9ea82a)
 
 As set out in <i>Where and When</i>, if something happens within a location, it is part of that location, and if a person walks through a location, there is a temporal chunk of them that is part of that location. Likewise, if a person is traveling in a car, there is a temporal part of them that is part of the car. Being somewhere is therefore a matter of parts and wholes, asserted with <i>isPartOf</i>, and both the thing located and the place it is in are <i>States</i>.
@@ -515,7 +514,7 @@ Every geometry must say which coordinate reference system (CRS) its coordinates 
 
 * [aCopyOf](#afb98a78-7f58-4a5a-9cc0-f140811bccd5)
 * [Artefact](#221ba44e-7562-4b00-bb1d-7c246d738fe1)
-* [couple](#85feafd9-50a0-42ea-9cc7-8dc7b055f47b)
+* [couple](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#85feafd9-50a0-42ea-9cc7-8dc7b055f47b) (ies-top)
 * [documentedBy](#df65005d-f603-4d63-ac78-b8ac8b4b6d74)
 * [DocumentFormat](#000c5bd1-f02a-4350-a129-9574e3e9d8f3)
 * [DocumentSection](#33903533-ff0f-4421-95cc-b57f8508c07e)
@@ -532,10 +531,10 @@ Every geometry must say which coordinate reference system (CRS) its coordinates 
 * [published](#ddef4a69-71a5-490f-98ce-6e55f8298feb)
 * [Representation](#a4a8f4f5-edc5-48a9-a926-024a25801f5f)
 * [SetOfIndividualDocuments](#a2c3a0dc-2f0d-46ec-9e7e-b7ad443397fc)
-* [SetOfStates](#e25c3b00-4ca3-40f4-9443-15c9dc4ee972)
+* [SetOfStates](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#e25c3b00-4ca3-40f4-9443-15c9dc4ee972) (ies-top)
 * [SetOfTimeBoundedStates](#18182b3f-22e3-4682-a4ce-5bd09e6c3c09)
 * [startBoundOfSet](#8343be41-469d-40b8-bff2-1c3b78488d6f)
-* [Thing](#27c6bcf1-9ffe-4172-ac2c-e32653b43014)
+* [Thing](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#27c6bcf1-9ffe-4172-ac2c-e32653b43014) (ies-top)
 * [Title](#53d0d18a-d2da-41fd-bd59-9092874411bd)
 * [VersionNumber](#b9acf20b-311c-4be0-bfd4-a86912c80692)
 * [versionOf](#3f57b7ac-28b9-445d-bb0b-fe4405a6c933)
@@ -558,7 +557,7 @@ IES makes a clear distinction between a specific, individual copy of a document,
 
 A <i>Ticket </i>is an <i>WorkOfDocumentation </i>that authorises access to an <i>Activity </i>- e.g. a travel service, entertainment event etc. There are to be used with the Entitlement and Ownership pattern to articulate the Activities or Entitlements they grant access to. In the modern age, there can be multiple copies of the same ticket (<i>IndividualTickets</i>), either printed out or stored on one or many digital devices. The Entitlement pattern assumes that while there can be multiple copies of a ticket, it is normally just one or a few of those individual tickets that grant access.
 
-## <a id="{7782E49B-2F99-4ecd-9004-EDEE21511B5E}"></a>System
+## <a id="7782e49b-2f99-4ecd-9004-edee21511b5e"></a>System
 
 
 ### <a id="4f034e11-1204-44ad-9aec-964a5606aed9"></a>Person
@@ -592,16 +591,15 @@ A <i>Ticket </i>is an <i>WorkOfDocumentation </i>that authorises access to an <i
 * [Person](#673a1da9-3a5d-4310-9752-f0899f31de5d)
 * [PersonName](#7f24585b-f372-4e3b-86c8-c15c702252d7)
 * [PersonOrOrganization](#cc6c3605-ccf7-4f23-af4c-0be46f1fb5f5)
-* [PersonState](#dc093146-100b-4e65-a1a5-4040ac785213)
 * [PersonTitle](#b42cfb5b-1501-4d8d-9a14-5e21286fc371)
 * [RegionalConstituency](#de6b8201-3ff0-4dba-9b2a-01bb02dc6ec3)
 * [SetOfLivingOrganisms](#d2e0d19c-d606-4a06-8170-c680ec9734ce)
 * [SetOfPersons](#a368032e-957e-46de-adba-535d9062b8e2)
-* [SetOfStates](#e25c3b00-4ca3-40f4-9443-15c9dc4ee972)
+* [SetOfStates](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#e25c3b00-4ca3-40f4-9443-15c9dc4ee972) (ies-top)
 * [Sex](#310edd2b-0086-4fc7-ba59-46ac001b0ebf)
 * [Skill](#90de0c27-8ee7-4e15-92a5-031319613db5)
 * [spokenLanguage](#4efe40ac-08c0-40b7-bc68-b11d0306ee78)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 * [Surname](#ee38c8df-437f-46cc-92f5-45bd93724afe)
 * [System](#a0cf4d1d-294d-41ca-8baa-b8bc12efe9b2)
 
@@ -681,12 +679,12 @@ An organization can participate in an <i>Activity,</i> but the participation rar
 * [HumanMadeSystem](#f6b05d87-5fd9-437d-b2b2-366407489912)
 * [InformationProcessingSystem](#b0166f18-6edd-4ec3-bfe2-f19db449e5c1)
 * [SetOfInformationProcessingSystems](#322b471c-b825-4862-b974-29a18c211f43)
-* [SetOfStates](#e25c3b00-4ca3-40f4-9443-15c9dc4ee972)
+* [SetOfStates](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#e25c3b00-4ca3-40f4-9443-15c9dc4ee972) (ies-top)
 
 An <i>InformationProcessingSystem </i>is a <i>HumanMadeSystem and</i> an <i>Actor</i> which can transform or manipulate information.
 
 
-## <a id="{F3F615F8-6A4E-40c2-877F-64CB00106225}"></a>Activity
+## <a id="f3f615f8-6a4e-40c2-877f-64cb00106225"></a>Activity
 
 
 ### <a id="5948de5e-2ae1-40d7-8e86-1b834b13c3f2"></a>Communication and Attendance
@@ -732,7 +730,7 @@ The <i>Communication</i> activity can be used for communication that happens in 
 * [Activity](#443e9eac-efa7-4a34-8299-27822a193d5d)
 * [Actor](#91dc289a-74a8-40b9-b737-feaa7424bc6c)
 * [Artefact](#221ba44e-7562-4b00-bb1d-7c246d738fe1)
-* [couple](#85feafd9-50a0-42ea-9cc7-8dc7b055f47b)
+* [couple](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#85feafd9-50a0-42ea-9cc7-8dc7b055f47b) (ies-top)
 * [EndToEndActivity](#a72bc26a-54e4-4531-924e-9d2508ee358b)
 * [FusionOfIntegralParts](#519227c7-5c84-4ae0-8e44-b6eeb29e4f58)
 * [Identifier](#4357d08f-93d3-4e09-b816-df7226360339)
@@ -743,10 +741,10 @@ The <i>Communication</i> activity can be used for communication that happens in 
 * [Person](#673a1da9-3a5d-4310-9752-f0899f31de5d)
 * [PersonOrOrganization](#cc6c3605-ccf7-4f23-af4c-0be46f1fb5f5)
 * [Provision](#d5618a34-72b6-4b6f-a139-e89520ab8d05)
-* [RegularSpacetimeExtent](#dcb3f671-0fa3-4de6-b037-a011c432a087)
+* [RegularSpacetimeExtent](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#dcb3f671-0fa3-4de6-b037-a011c432a087) (ies-top)
 * [Representation](#a4a8f4f5-edc5-48a9-a926-024a25801f5f)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
-* [Thing](#27c6bcf1-9ffe-4172-ac2c-e32653b43014)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
+* [Thing](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#27c6bcf1-9ffe-4172-ac2c-e32653b43014) (ies-top)
 
 Accounts are ways to collect together activities which occur in the act of providing a service. The provider of that service is captured by the participation of an <i>AccountProvider</i> and the customer by an <i>AccountHolder</i>. The Exchange pattern can be used alongside <i>Account</i> to articulate what is being exchanged as part of the service e.g. the exchange of a monthly amount of water as part of a monthly billed provision of water to a home. There are also times when an <i>Artefact</i> participates in the provision of a service e.g. a bank card in relation to banking services or a WiFi router for the provision of internet.
 
@@ -760,7 +758,7 @@ Accounts are ways to collect together activities which occur in the act of provi
 * [FusionOfIntegralParts](#519227c7-5c84-4ae0-8e44-b6eeb29e4f58)
 * [PersonOrOrganization](#cc6c3605-ccf7-4f23-af4c-0be46f1fb5f5)
 * [PlaceOnEarth](#55e04625-48ec-4b77-8150-4c8324594ad5)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 
 In a 4D ontology, the co-location of two or more individuals is expressed through all those individuals being a part of a location at a given time. However, there are cases where it is useful to explicitly call out co-location for the purpose of querying. This pattern offers a pragmatic solution while remaining consistent with a 4D approach.
 In IES-Core, <i>CoLocation </i>is defined as a fusion of states that are deemed to be co-located. A <i>CoLocation </i>instance must contain at least two fused states - each a part of it<i>. </i>Additionally, the instance must be associated with at least one place-of-Earth. More specific locations can be added later if greater precision is needed.
@@ -787,7 +785,7 @@ In IES-Core, <i>CoLocation </i>is defined as a fusion of states that are deemed 
 * [RightGrantingArtefact](#a8b29c2f-f558-48ca-a3d4-7f05d067d384)
 * [RightHolder](#71f225ee-0dae-4363-9d8e-bc5b34db62f3)
 * [RightTo](#9e747a74-553d-4d62-b0f5-e66afd9679f2)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 
 Expressing the ownership of things is a common use case but it a complex topic.
 Strictly speaking, the property or assets of a person or organization is a question of rights. No-one actually owns something; they have a legal right to that thing. 
@@ -813,7 +811,7 @@ IES-Core deals with ownership by first dealing with rights, which is an activity
 * [PersonOrOrganization](#cc6c3605-ccf7-4f23-af4c-0be46f1fb5f5)
 * [RightHolder](#71f225ee-0dae-4363-9d8e-bc5b34db62f3)
 * [RightTo](#9e747a74-553d-4d62-b0f5-e66afd9679f2)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 * [TransactionActivity](#5bccfd0d-d48e-4765-83f6-7056d7cd89a2)
 * [TransactionParticipant](#4cf340d7-474d-40d7-9416-102964083670)
 
@@ -833,9 +831,9 @@ In IES-Core, this process is represented by an <i>Exchange</i> activity, which c
 * [Journey](#52e9683f-dea0-4845-b75c-d2b218f5bb49)
 * [Movement](#5d61d503-bf44-4069-a8e1-0f9cea34ea91)
 * [PlaceOnEarth](#55e04625-48ec-4b77-8150-4c8324594ad5)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 
-The travel or movement of a single individual (person or otherwise) from one place to another is articulated using a temporal part (a <i>State</i>) of that individual. This temporal part begins with a <i>Departure</i> state and concludes with an <i>Arrive</i> state. The time and place of where it moves from and time and place where it moves to, can then be asserted by the <i>PlaceOnEarth </i>and <i>Period</i> they are part of.
+The travel or movement of a single individual (person or otherwise) from one place to another is articulated using a temporal part (a <i>State</i>) of that individual. This temporal part begins with a <i>Departure</i> state and concludes with an <i>Arrival</i> state. The time and place of where it moves from and time and place where it moves to, can then be asserted by the <i>PlaceOnEarth </i>and <i>Period</i> they are part of.
 Sometimes we need to describe the coordinated movement of multiple individuals. In such cases, we combine the all the "moving" states into a collective <i>Movement</i> activity.
 We can sometime refer to travel as consisting multiple "legs". For example, a trip from New York to Rome might involve an initial flight to London followed by a second flight to Rome. Similarly, a person's commute could include driving to a train station, taking the train, and then walking to the office. The <i>EndToEndActivity</i> of <i>Journey</i> is used to collect together individual <i>Movement</i> activities as parts to support said use case.
 
@@ -873,7 +871,7 @@ We can sometime refer to travel as consisting multiple "legs". For example, a tr
 * [Participation](#b47636e7-e6c4-456f-b755-8ad164240a33)
 * [Person](#673a1da9-3a5d-4310-9752-f0899f31de5d)
 * [PersonOrOrganization](#cc6c3605-ccf7-4f23-af4c-0be46f1fb5f5)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 
 An <i>Observation</i> is an activity which involves an <i>Actor</i>(s) participating as an <i>Observer(s)</i> of any other <i>State(s) </i>(the <i>Observed), which can include other activities.</i> Note that the locations of <i>Observer</i> and <i>Observed</i>, can be different.
 
@@ -888,16 +886,16 @@ An <i>Observation</i> is an activity which involves an <i>Actor</i>(s) participa
 * [assessed](#f20f37cf-d03d-4f41-bd19-1fecf02d153d)
 * [Assessment](#6a1b89bd-af2f-4493-b15c-69fbcca5b702)
 * [Assessor](#b9f63b51-abdf-4aac-998e-ecc78c8df9fa)
-* [couple](#85feafd9-50a0-42ea-9cc7-8dc7b055f47b)
+* [couple](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#85feafd9-50a0-42ea-9cc7-8dc7b055f47b) (ies-top)
 * [FusionOfIntegralParts](#519227c7-5c84-4ae0-8e44-b6eeb29e4f58)
 * [InformationProcessingSystem](#b0166f18-6edd-4ec3-bfe2-f19db449e5c1)
 * [Organization](#e09d8f52-5b28-4ee6-af3a-935467b8dc45)
 * [Participation](#b47636e7-e6c4-456f-b755-8ad164240a33)
 * [Person](#673a1da9-3a5d-4310-9752-f0899f31de5d)
 * [PersonOrOrganization](#cc6c3605-ccf7-4f23-af4c-0be46f1fb5f5)
-* [RegularSpacetimeExtent](#dcb3f671-0fa3-4de6-b037-a011c432a087)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
-* [Thing](#27c6bcf1-9ffe-4172-ac2c-e32653b43014)
+* [RegularSpacetimeExtent](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#dcb3f671-0fa3-4de6-b037-a011c432a087) (ies-top)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
+* [Thing](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#27c6bcf1-9ffe-4172-ac2c-e32653b43014) (ies-top)
 
 In IES-Core, <i>Assessment</i> is an activity in which an <i>Assessor</i> makes some subjective judgement against a thing. This can be a judgement of belief in a thing's possibility, categorization or other qualitative aspect. The thing being assessed can be anything including the intangible e.g. a set or relationship. As a result, it isn't necessarily a participation and therefore it is modelled as a property of the <i>Assessment</i> called <i>assessed</i>.
 This pattern shall be extended using SKOS taxonomies to satisfy requirements for the different sorts of assessments users might need.
@@ -919,10 +917,10 @@ This pattern shall be extended using SKOS taxonomies to satisfy requirements for
 * [Person](#673a1da9-3a5d-4310-9752-f0899f31de5d)
 * [PersonOrOrganization](#cc6c3605-ccf7-4f23-af4c-0be46f1fb5f5)
 * [Possession](#9da639df-9d82-42c6-85e6-153790f6bdb1)
-* [SelfDisconnectedState](#0c7b7816-2469-49a3-bb1b-215591f1bf60)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
-* [TemporallyIntermittentState](#54795bb4-0a44-4837-ad45-2e51ede3dd2f)
-* [TemporallyUninterruptedState](#01fbe830-dc8b-4c9d-8cda-d8d2bfd22dfe)
+* [SelfDisconnectedState](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#0c7b7816-2469-49a3-bb1b-215591f1bf60) (ies-top)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
+* [TemporallyIntermittentState](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#54795bb4-0a44-4837-ad45-2e51ede3dd2f) (ies-top)
+* [TemporallyUninterruptedState](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#01fbe830-dc8b-4c9d-8cda-d8d2bfd22dfe) (ies-top)
 * [Usage](#2d2db9cc-7e06-45ca-b239-03603271cb32)
 
 Access is an activity in IES-Core which is used for material access to something and not the right to access something - see Entitlement and Ownership pattern for that. Moreover, access is separate to ownership of a thing. The <i>Accessor</i> may well be the legal owner (again, see Entitlement and Ownership pattern) but may also be a result of borrowing, temporary custodianship or even unauthorized access or theft.
@@ -952,12 +950,12 @@ In most cases, assess can be identified as either the activity of <i>ContinuousA
 * [Organization](#e09d8f52-5b28-4ee6-af3a-935467b8dc45)
 * [Participation](#b47636e7-e6c4-456f-b755-8ad164240a33)
 * [Person](#673a1da9-3a5d-4310-9752-f0899f31de5d)
-* [State](#885fc001-7738-47ab-8870-30d004a57180)
+* [State](https://github.com/IES-Org/ies-top/blob/main/docs/ies-top.md#885fc001-7738-47ab-8870-30d004a57180) (ies-top)
 
-<i>LifecycleActivity</i> covers the creation, modification and destruction of individual specifically<i> Artefacts</i>. The lifespans of <i>Artefacts</i> are tied to <i>Create</i> and <i>Destroy</i> activities.
+<i>LifecycleActivity</i> covers the creation, modification and destruction of individuals - specifically<i> Artefacts</i>. The lifespans of <i>Artefacts</i> are tied to <i>Create</i> and <i>Destroy</i> activities.
 
 
-## <a id="{D12CCF4D-601B-4ae3-B1BC-B44E8F47C996}"></a>ies_core
+## <a id="d12ccf4d-601b-4ae3-b1bc-b44e8f47c996"></a>All Resources
 
 
 ### <a id="f07caca3-30f9-45ac-b35a-d53854355196"></a>Accent
@@ -965,53 +963,53 @@ A Characteristic whose members are people who all share the same national or reg
 
 
 ### <a id="9c157ce3-5a00-47e1-a35d-6784bcf9b107"></a>Access
-An activity between a <a href="#100B93CD-937E-4fdd-8851-02D1DC07F5B6"><font color="#0000ff"><u>ResponsibleActorState</u></font></a> and an <a href="#F4EDE167-6F5A-417d-9984-0221CCDF752C"><font color="#0000ff"><u>Entity</u></font></a> they have access to - e.g. a FinancialAccount, CommunicationsDevice, etc. This is material access not having the right to access
+An Activity between a PersonOrOrganization and a State they have access to - e.g. an Account, an InformationProcessingSystem, etc. This is material access, not having the right to access
 
 
 ### <a id="85c92cb5-05de-46e4-a29a-21f24765f447"></a>Accessed
-
+A Participation where a State is accessed in an Access.
 
 ### <a id="c258cf5f-a167-4864-aff9-cb9d680ef826"></a>Accessor
-
+A Participation where a PersonOrOrganization has access to a State in an Access.
 
 ### <a id="7d2bc61d-67e3-423f-9cc1-ab4c6fec8551"></a>Account
-An EndToEndActivity that is the collection of all activities that are part of the act of a providing a service between service provider and service consumer.
+An EndToEndActivity that is the collection of all activities that are part of the act of providing a service between service provider and service consumer.
 
 ### <a id="f0a99e8e-b116-4925-a50e-0a024d29fccc"></a>AccountAdminActivity
-A <a href="#94CEDBD1-8E3D-4cb4-8155-FBD621DA6A0D"><font color="#0000ff"><u>BusinessEvent</u></font></a> that an <a href="#31BFE794-924E-44e3-942E-ADC9ED19FBA1"><font color="#0000ff"><u>Account</u></font></a> participates in
+An Activity that an Account participates in
 
 
 ### <a id="9693758b-a11c-493d-84ce-c80e47ecf18c"></a>AccountClosure
-An <a href="#19E90CA4-F0EB-4245-826E-EDC278642B41"><font color="#0000ff"><u>AccountAdminEvent</u></font></a> where an <a href="#31BFE794-924E-44e3-942E-ADC9ED19FBA1"><font color="#0000ff"><u>Account</u></font></a> is shut down.
+An AccountAdminActivity where an Account is terminated.
 
 
 ### <a id="f3b91341-7a4c-4fb0-b21a-7b3333ecbed3"></a>AccountDetails
-
+A Representation that gives the details of an Account - e.g. the name of the account holder as recorded by the provider.
 
 ### <a id="e682fbfe-6589-4f3e-af50-1bdc3344e4f1"></a>AccountHolder
-
+A Participation where a PersonOrOrganization is the customer in an Account - i.e. the one the service is provided to.
 
 ### <a id="5d631dcc-d745-4ddc-9e6b-9efa0b07da3e"></a>AccountInCommunication
-
+A Participation where an Account is used to communicate in a PartyInCommunication - e.g. an email account.
 
 ### <a id="7d21d4f3-bd4a-4e7b-a34d-6865fa1ec024"></a>AccountNumber
 The account number for the respective Account
 
 ### <a id="a97c14c5-3c4a-4935-9b59-ca5612001f53"></a>AccountOpening
-An AccountAdminEvent where a new Account is opened
+An AccountAdminActivity where a new Account is opened
 
 
 ### <a id="6ab883d4-3230-48f6-8543-b458e9ec714b"></a>AccountProvider
-
+A Participation where a PersonOrOrganization provides the service in an Account.
 
 ### <a id="5703251e-4516-4888-8d90-3a8336c44ce0"></a>AccountUpdate
-An AccountAdminEvent where an Account is modified
+An AccountAdminActivity where an Account is modified
 
 
 ### <a id="afb98a78-7f58-4a5a-9cc0-f140811bccd5"></a>aCopyOf
-An <a href="#BBC06281-340F-458f-A057-82193F32C9DD"><font color="#0000ff"><u>rdf:type</u></font></a> <a href="#DCE662F5-7BDB-457e-AE7E-2E5FE43DBA1A"><font color="#0000ff"><u>relationship</u></font></a> that asserts a Document is a copy of WorkOfDocumentation
+An rdf:type relationship that asserts an IndividualDocument is a copy of a WorkOfDocumentation
 
-Note: Document instances are individual physical documents whereas <a href="#F0B48978-D4E4-45a4-8238-091A5B714D82"><font color="#0000ff"><u>WorkOfDocumentation</u></font></a> is the general case of a document - e.g. "War and Peace" vs "my copy of <a href="#D4F568F5-7BC4-489d-94BC-AE1305E5C0C2"><font color="#0000ff"><u>War</u></font></a> and Peace"
+Note: IndividualDocument instances are individual physical documents whereas WorkOfDocumentation is the general case of a document - e.g. "War and Peace" vs "my copy of War and Peace"
 
 ### <a id="b3358483-a264-4412-9d00-ba82e3752cd7"></a>ActiveParticipation
 A Participation where the participant is "actively" engaged in the Activity.
@@ -1033,28 +1031,28 @@ e.g. all London buses being red, all heavyweight boxers weighing more than 200lb
 
 
 ### <a id="b6ac8bf8-1060-4fea-b00b-8ad509df69e9"></a>allHaveDisposition
-
+An rdfs:subClassOf relationship that asserts that all instances of a SetOfStates share a particular Disposition - e.g. all aircraft of one model being capable of Mach 2.
 
 ### <a id="1804b042-b78c-48b9-8d52-c872689ffdeb"></a>Alliance
 An Organization made up of allies - these could be people or organizations, and the alliance may be quite loose.
 
 
 ### <a id="76f0e234-ca6e-40b7-905e-8d5c30f24209"></a>ArbitraryPeriod
-A <a href="#3FDFA898-C340-4279-8B3C-275359D5B02D"><font color="#0000ff"><u>PeriodOfTime</u></font></a> for which is not delineated by a particular clock period - e.g. not a year, not a month, not a day, not an hour, etc. Instead it is one which is most clearly specified in terms of start and end that are <a href="#2173F463-524C-457c-B106-51322F64F122"><font color="#0000ff"><u>ParticularPeriods</u></font></a>.
+A Period that is not delineated by a particular clock period - e.g. not a year, not a month, not a day, not an hour, etc. Instead it is one which is most clearly specified in terms of start and end that are ParticularPeriods.
 
 
 ### <a id="93ed6955-f6b9-4d4e-b174-10550153761a"></a>Arrival
-
+A State that is a finish of a moving State, marking the end of its Movement. Where and when it arrives is given by the PlaceOnEarth and period that the Arrival is part of.
 
 ### <a id="221ba44e-7562-4b00-bb1d-7c246d738fe1"></a>Artefact
 A human-made state.
 
 ### <a id="f20f37cf-d03d-4f41-bd19-1fecf02d153d"></a>assessed
-An owl:objectProperty that links an Assessment to the rdfs:Resource that is assessed to be true.
+A couple that links an Assessment to the rdfs:Resource that is assessed to be true.
 
 
 ### <a id="6a1b89bd-af2f-4493-b15c-69fbcca5b702"></a>Assessment
-An Activity where an actor makes a subjective judgement against a thing. This can be a judgement of belief in a thing�s possibility, categorization or other qualitative aspect.
+An Activity where an actor makes a subjective judgement against a thing. This can be a judgement of belief in a thing's possibility, categorization or other qualitative aspect.
 
 Examples include:
 - Having 'HIGH' confidence that Anne committed the murder.
@@ -1069,7 +1067,9 @@ An ActiveParticipation where an Actor assesses something to be true.
 
 
 ### <a id="ee89f97e-f3a5-4ef3-a73e-646e0db70684"></a>Attendance
+A Participation where a PersonOrOrganization attends a Meeting.
 
+Note: the identity of the attendee may not be known. An Attendance can be recorded on its own and linked to the attendee later, when more is known.
 
 ### <a id="4ac55554-9e8c-43a4-baf8-5cc912a6be07"></a>attribute
 Attributes are not as widely used in IES, they are only used as pragmatic shortcuts for more philosophically complex structures.
@@ -1079,7 +1079,7 @@ Attributes are not as widely used in IES, they are only used as pragmatic shortc
 A state at the beginning of a LivingOrganism's spatiotemporal extent.
 
 ### <a id="36f517d6-27ea-47f0-a8aa-4f92deffd333"></a>Capability
-A Disposition where all the instances share the same capability.
+A Disposition where all the instances share the same capability. 
 
 It may be that the State has never actually done the thing it is capable of - e.g. an aircraft capable of Mach 2 but that has not yet flown that fast.
 
@@ -1087,14 +1087,14 @@ Example: Vehicles capable of Mach 2
 
 
 ### <a id="fb9df2ee-cbeb-4bf5-abd4-34405dc3bc52"></a>category
-
+A property linking a Thing to a skos:Concept that more narrowly defines it (taxonomically) than its IES class. The Thing is still typed with rdf:type to an IES class.
 
 ### <a id="2085ee5c-09ce-4467-bc60-5bb5c7af4f02"></a>Characteristic
 A SetOfRegularSpacetimeExtents whose instances all share a common property - e.g. they are all the same color, mass, etc. 
 
 
 ### <a id="f3b474cb-755e-4062-a714-f55b01e54924"></a>CharacterString
-
+A Sign made up of a sequence of characters - e.g. one occurrence of the word "London" written or printed on a page, embossed, or stored in a computer file.
 
 ### <a id="57160f30-618c-4b30-b817-be952b309052"></a>CoLocation
 A <i>FusionOfIntegralParts</i> where the activity is uncertain, but it is known that some states were present
@@ -1108,17 +1108,17 @@ A Characteristic whose members all have the same color
 
 
 ### <a id="40afb1ba-d0a5-4690-b877-809437f28819"></a>CommercialOrganization
-
+An Organization that is run for profit.
 
 ### <a id="7357099c-e2dc-4b87-b970-24df2fabac06"></a>Communication
 An activity where two or more parties interact and exchange information
 
 
 ### <a id="fb6c0026-742a-461b-a00e-08ef5e662a9d"></a>ContinuousAccess
-
+An Access with no gap in time - e.g. a single session using a computer at a library.
 
 ### <a id="e11ff809-6ab4-45f3-9c5a-4bc56b0f06f4"></a>Contract
-
+An Artefact that records an agreement between two or more parties that can be enforced by law.
 
 ### <a id="4df30ff1-e3cd-4029-82bd-7c826529bada"></a>Country
 A PlaceOnEarth whose land extent / borders are recognised as a Country by the International Organization for Standardization (ISO)
@@ -1136,34 +1136,34 @@ A State that marks the beginning of a state, usually an Artefact.
 
 
 ### <a id="4d497045-7245-4ab9-8b9a-3c315cc98211"></a>Creator
-An <a href="#C5AB420C-1AB6-479a-97E1-4F2FD37725CB"><font color="#0000ff"><u>EventParticipant</u></font></a> where a <a href="#D09EDE21-E862-4ec1-BC0F-045CCE5454A9"><font color="#0000ff"><u>ResponsibleActor</u></font></a> participates in a <a href="#AF60517B-E4EF-48ca-BE0F-56E0A89660FD"><font color="#0000ff"><u>Create</u></font></a> event as a creator
+An ActiveParticipation where an Actor participates in a Create activity as a creator
 
 
 ### <a id="c35e510d-2e2e-411b-93d3-82330560e729"></a>CriminalOrganization
-
+An Organization that breaks the law in an organized way.
 
 ### <a id="31b164c8-443c-4457-a4d3-eabed321fd93"></a>DeathState
-A state at the conclusion a LivingOrganism's spatiotemporal extent.
+A state at the conclusion of a LivingOrganism's spatiotemporal extent.
 
 ### <a id="92961cef-34e6-4bcd-a024-1400a08cc003"></a>Department
-
+An Organization that is part of another Organization - e.g. the finance department of a company.
 
 ### <a id="9d283645-51ed-46ad-8cc5-284c372fcf12"></a>Departure
-
+A State that is a start of a moving State, marking the beginning of its Movement. Where and when it departs is given by the PlaceOnEarth and period that the Departure is part of.
 
 ### <a id="848b8a17-00e1-4b76-8246-cb03ad1763bd"></a>Destroy
-A <a href="#FA07AB7A-0EE8-4258-BE8B-260F9A1192A7"><font color="#0000ff"><u>LifecycleEvent</u></font></a> where an <a href="#F4EDE167-6F5A-417d-9984-0221CCDF752C"><font color="#0000ff"><u>Entity</u></font></a> is destroyed
+A LifecycleActivity where a state is destroyed
 
 
 ### <a id="a9ee8f29-2561-4b09-aec0-142de9beb778"></a>Destroyed
-A state that marks the destruction of a state, usually an Artifact.
+A state that marks the destruction of a state, usually an Artefact.
 
 ### <a id="c05d2239-7ffb-4d27-918d-954da01a1d78"></a>Destroyer
-An <a href="#C5AB420C-1AB6-479a-97E1-4F2FD37725CB"><font color="#0000ff"><u>EventParticipant</u></font></a> where a <a href="#D09EDE21-E862-4ec1-BC0F-045CCE5454A9"><font color="#0000ff"><u>ResponsibleActor</u></font></a> participates in a <a href="#27000BBA-F3F9-4355-B466-92CE04477C9B"><font color="#0000ff"><u>Destroy</u></font></a> event as a destroyer
+An ActiveParticipation where an Actor participates in a Destroy activity as a destroyer
 
 
 ### <a id="3a8d029d-e43d-4a16-a220-ee8b4b802aa4"></a>Disposition
-A ClassOfElement whose instances all share the same disposition - e.g. capability or tendency
+A SetOfStates whose instances all share the same disposition - e.g. capability or tendency
 
 Example: Vehicles capable of Mach 2
 
@@ -1172,53 +1172,55 @@ Example: Vehicles capable of Mach 2
 An isRepresentedAs relationship that asserts a WorkOfDocumentation is about a Thing.
 
 ### <a id="000c5bd1-f02a-4350-a129-9574e3e9d8f3"></a>DocumentFormat
-A <a href="#CCC8FA06-CDA8-491d-BFFC-0A88D6A565B1"><font color="#0000ff"><u>ClassOfIndividualDocument</u></font></a> whose members are all of the same document <a href="#EF2C13D4-7106-4799-BB72-7CD47714F257"><font color="#0000ff"><u>format</u></font></a> - e.g.
+A SetOfIndividualDocuments whose members are all of the same document format - e.g.
 
 PDF
 MS Word
 
 
 ### <a id="33903533-ff0f-4421-95cc-b57f8508c07e"></a>DocumentSection
-A <a href="#675A5C23-0746-43d0-96D0-AF0DF72CD697"><font color="#0000ff"><u>Representation</u></font></a> that is a section/chapter/paragraph in a <a href="#F0B48978-D4E4-45a4-8238-091A5B714D82"><font color="#0000ff"><u>WorkOfDocumentation</u></font></a>
+A Representation that is a section/chapter/paragraph in a WorkOfDocumentation
 
 Note: inRepresentation should be used to associate the DocumentSection with the WorkOfDocumentation or other DocumentSection it is part of.
 
 
 ### <a id="482f061e-4262-40f8-87b9-b099d9ac7f7b"></a>duration
-
+An rdf:type relationship that asserts a State is a member of a SetOfStatesWithParticularDuration - i.e. it lasts for that duration.
 
 ### <a id="1d46d575-3ac3-4793-917c-b06ae53e628a"></a>EducationalOrganization
-
+An Organization that provides education.
 
 ### <a id="20732e8a-a42b-4cf5-be38-c005a2be6b46"></a>endBoundOfSet
-A <a href="#DCE662F5-7BDB-457e-AE7E-2E5FE43DBA1A"><font color="#0000ff"><u>relationship</u></font></a> linking a <a href="#E7A659A5-9059-4ea5-8FAB-8A29AFC47D9A"><font color="#0000ff"><u>TimeBoundedClass</u></font></a> to the <a href="#2173F463-524C-457c-B106-51322F64F122"><font color="#0000ff"><u>ParticularPeriod</u></font></a> that marks the end bound date of its instances
+A couple linking a SetOfTimeBoundedStates to the ParticularPeriod that marks the end bound date of its instances
 
 
 ### <a id="a72bc26a-54e4-4531-924e-9d2508ee358b"></a>EndToEndActivity
 Must have other activities as parts. An Activity (usually of long duration) whose identity is made up of an integral number of other Activities.
 
 ### <a id="e04564db-50fb-467c-8971-d9b4ecdf9586"></a>EndToEndTransaction
-
+An EndToEndActivity made up of the TransactionActivities of a single trade, from the first offer or order to the final Exchange.
 
 ### <a id="13ca075a-f03a-44b6-acd4-077875503204"></a>Entitlement
+An Activity where a PersonOrOrganization (the RightHolder) has a right to a State (the RightTo), and another party (the Recognizer) recognizes that right - e.g. a ticket holder's right to a seat at a concert, or a person's legal right to a house.
 
+Note: an Entitlement is a right to something, not material access to it - see Access.
 
 ### <a id="ae3d9f2d-2616-4b33-bc0a-360a947bfefc"></a>Ethnicity
-A ClassOfPerson whose members all share the same sex
+A SetOfPersons whose members all share the same ethnicity
 
 
 ### <a id="73b56915-088d-4e49-a34f-503dbc510fae"></a>Exchange
-
+A TransactionActivity where the rights to two or more States change hands - e.g. a car exchanged for money. An Exchange is made up of at least two ExchangeMovements.
 
 ### <a id="d8558615-b5b4-45e0-b8fc-5311a804f8ef"></a>ExchangeMovement
-
+A TransactionActivity, part of an Exchange, that ends one Entitlement and starts another - e.g. the car passing from the seller to the buyer.
 
 ### <a id="84c679a1-d3d3-45f3-8764-46ba14b5f242"></a>Facility
 RealEstate that is man-made. Examples include: Military camps, factories, sports facilities, airports, etc.
 
 
 ### <a id="e2e5cdbf-f48f-4f53-b277-9563af930d3f"></a>finiteMembershipCount
-An integer count of members of a FiniteClassOfElement. 
+An integer count of members of a FiniteSetOfExtents. 
 
 
 ### <a id="8df90785-8066-4e37-a8ff-64d4232cf266"></a>FiniteSetOfExtents
@@ -1233,7 +1235,7 @@ The first line of the Address including the number of the dwelling and the stree
 A Create activity that is the creation of fake artefacts.
 
 ### <a id="b7bc6bf3-ac03-49a7-8f2f-65f91d969c5b"></a>format
-The <a href="#EF2C13D4-7106-4799-BB72-7CD47714F257"><font color="#0000ff"><u>format</u></font></a> of the respective WorkOfDocumentation.
+The format of the respective WorkOfDocumentation.
 
 Examples:
 
@@ -1243,7 +1245,7 @@ MS Word
 
 
 ### <a id="f727b70f-3339-4eaa-a048-9bf9b73434b0"></a>formatOfIndividualDocument
-The <a href="#EF2C13D4-7106-4799-BB72-7CD47714F257"><font color="#0000ff"><u>format</u></font></a> of the respective IndividualDocument.
+The format of the respective IndividualDocument.
 
 Examples:
 
@@ -1252,14 +1254,14 @@ Printed
 
 
 ### <a id="cfba30c1-9012-43c0-b2c9-4d90a4f5f359"></a>FoundOrganization
-A Create Event where an Organisation is founded
+A Create activity where an Organization is founded
 
 
 ### <a id="519227c7-5c84-4ae0-8e44-b6eeb29e4f58"></a>FusionOfIntegralParts
 A State composed of multiple integral parts forming a single, unified spatiotemporal extent representing a composite state of interest.
 
 ### <a id="dbe3554a-c118-4520-8966-7a1658f8da01"></a>Gender
-A ClassOfPerson whose members all share the same identified gender
+A SetOfPersons whose members all share the same identified gender
 
 
 ### <a id="d582e991-d08e-4a36-b98d-45a51013fb36"></a>GeodeticPlace
@@ -1277,25 +1279,25 @@ A unique Identifier attributed to the respective PlaceOnEarth.
 A PersonName that is one of the given names of a Person
 
 Note:
-A GivenName will often be applied to a <a href="#47301D66-CBD5-4d10-9481-B66966A3F3A2"><font color="#0000ff"><u>State</u></font></a> of the Person, as names tend to change over time
+A GivenName will often be applied to a State of the Person, as names tend to change over time
 
 
 ### <a id="f39d718a-7d3a-462f-b1ea-8d25ac70901c"></a>GovernanceActivity
-An Event related to democratic processes or party politics
+An Activity related to democratic processes or party politics
 
 
 ### <a id="72015c19-d922-47a8-b0a5-d744690f338a"></a>GovernmentOrganization
-
+An Organization that is part of, or controlled by, a national or local government.
 
 ### <a id="9c14da25-c1a8-456e-aea9-37ea1c6e01ac"></a>hasAssociatedRepresentation
 Use with care, this is meant to relate representations that are referred by or mentioned by a Thing but which they are not representations of that Thing.
 
 ### <a id="b7999e75-fa09-441a-b62d-b9bc3a97cf85"></a>hasCharacteristic
-An <a href="#BBC06281-340F-458f-A057-82193F32C9DD"><font color="#0000ff"><u>rdf:type</u></font></a> <a href="#DCE662F5-7BDB-457e-AE7E-2E5FE43DBA1A"><font color="#0000ff"><u>relationship</u></font></a> that asserts an Element has a Characteristic or Measure
+An rdf:type relationship that asserts a RegularSpacetimeExtent has a Characteristic or Measure
 
 
 ### <a id="4495f6db-149a-4866-b2d3-ceed4324ff1d"></a>hasEthnicity
-The ethnic group that the respective <a href="#5D5C5B9B-5E90-4100-8353-8EE9F3D772E2"><font color="#0000ff"><u>Person</u></font></a> belongs to.
+The ethnic group that the respective Person belongs to.
 
 The Metropolitan Police standard shall be used as the reference data standard.
 
@@ -1304,43 +1306,43 @@ The Metropolitan Police standard shall be used as the reference data standard.
 A relationshipBetweenUniverseMates between a State and a GeodeticPlace that stands in as an approximation of where the state is located. A state can have more than one geodetic counterpart: it may be approximated by a point, a line, an area or a volume, at different levels of accuracy, and in different coordinate reference systems.
 
 ### <a id="f624db5f-59ec-437f-97b2-e52a0306e074"></a>hasICalRepresentation
-
+An isRepresentedAs relationship that links a RecurringTimespan to the ICalRepresentation that describes its recurrence.
 
 ### <a id="0c0a078a-70ef-4f0d-9841-3a3a6a7171e2"></a>hasIdentifiedGender
-
+An rdf:type relationship that asserts a Person is a member of a Gender - i.e. the gender the Person identifies as.
 
 ### <a id="d6ae651c-2252-47ff-85b9-848d14a8ab26"></a>hasName
-
+An isRepresentedAs relationship that asserts a Name refers to a Thing.
 
 ### <a id="6f9353e2-2cfa-4017-a2af-3359ad131039"></a>hasQuantity
-An <a href="#D106A0A9-55C4-454f-9E20-35BA54114036"><font color="#0000ff"><u>isRepresentedAs</u></font></a> <a href="#DCE662F5-7BDB-457e-AE7E-2E5FE43DBA1A"><font color="#0000ff"><u>relationship</u></font></a> that points to a qudt:Quantity which represents a Measure
+An isRepresentedAs relationship that points to a qudt:Quantity which represents a Measure
 Note: a given Measure may have more than quantity associated to it(e.g. 1kg or 2.2lbs) in different units of measure.
 
 
 ### <a id="d2c21f1c-52d8-401f-aa8f-369231968235"></a>hasSex
-
+An rdf:type relationship that asserts a LivingOrganism is a member of a Sex.
 
 ### <a id="ee39e108-9618-4d52-9e32-e4b4382aef4a"></a>hasSkill
-
+An rdf:type relationship that asserts a Person is a member of a Skill - i.e. the Person has that skill.
 
 ### <a id="e6fd0971-b0ef-48ec-a6a0-d0edb0e0c3ab"></a>hasTheme
-A couple linking an Activity to a <font color="#0000ff"><u>Thing</u></font> that is a theme (or topic).
+A couple linking an Activity to a Thing that is a theme (or topic).
 
 Examples:
-* An Activity being investigated <a href="#FA4DDF04-16DA-4b5c-AE9A-6AB8CD07DCDB"><font color="#0000ff"><u>after</u></font></a> it occurred.
-* A general investigation into a Location.
+* An Activity being investigated after it occurred.
+* A general investigation into a location.
 * A Meeting discussing a new project
-* A <a href="#F186E39F-A251-4b84-85E9-577C7290F6D9"><font color="#0000ff"><u>VoiceCall</u></font></a> about a <a href="#3B916F09-F3F4-43e9-9C84-99009C685396"><font color="#0000ff"><u>Vehicle</u></font></a>.
+* A voice-call about a Vehicle.
 
 
 ### <a id="f6b05d87-5fd9-437d-b2b2-366407489912"></a>HumanMadeSystem
 A system that is also an Artefact.
 
 ### <a id="fb6ffbda-2dac-4524-920f-16d6bd69e109"></a>ICalRepresentation
-
+A Representation of a recurrence, written with the iCal RDF properties ical:rrule, ical:dtstart and ical:dtend - e.g. every Monday from 09:00 to 09:59.
 
 ### <a id="4357d08f-93d3-4e09-b816-df7226360339"></a>Identifier
-A <a href="#7D7CC966-56EB-4220-A650-A993E598F2E2"><font color="#0000ff"><u>Name</u></font></a> that is unique within the specified context.
+A Name that is unique within the specified context.
 
 ### <a id="3ed47126-05ca-461e-bb4f-bd62bfe66cfe"></a>inCRS
 An rdf:type relation that states which coordinate reference system (CRS) a GeodeticPlace belongs to. 
@@ -1350,70 +1352,70 @@ Note: A similar property is being considered for inclusion in GeoSPARQL. When Ge
 ### <a id="54a8e3be-4b61-4362-92f2-3fb021dcd970"></a>IndividualDocument
 An Artefact that is a written, photographed or drawn representation of thoughts. This might include, but not limited to, formal reports, books, legal instruments. Such documents might exist in a wide variety of forms, both printed and in electronic form.
 
-Note: this is an individual document  - i.e. physical or (rarely) a specific electronic copy (e.g. on a specific hard disk...told you it was rare). In most cases, we refer to the document in general - <a href="#F0B48978-D4E4-45a4-8238-091A5B714D82"><font color="#0000ff"><u>WorkOfDocumentation</u></font></a> 
+Note: this is an individual document - i.e. physical or (rarely) a specific electronic copy (e.g. on a specific hard disk...told you it was rare). In most cases, we refer to the document in general - WorkOfDocumentation 
 
 
 ### <a id="83bc3d7e-2609-473c-8ab8-194c531031ab"></a>IndividualDocumentID
-An Identifier used to uniquely identify an <a href="#0F327324-6B4E-40b1-B96B-97A334BA5E4A"><font color="#0000ff"><u>IndividualDocument</u></font></a>
+An Identifier used to uniquely identify an IndividualDocument
 
 
 
 ### <a id="ae8d0d1f-ca26-427d-a09c-c76187aeb127"></a>IndividualTicket
-
+An IndividualDocument that is one copy of a Ticket - e.g. a printed ticket, or a ticket stored on a phone.
 
 ### <a id="b0166f18-6edd-4ec3-bfe2-f19db449e5c1"></a>InformationProcessingSystem
 InformationProcessingSystem represents any technical or computational system capable of receiving, storing, manipulating, or transmitting information.
 
 ### <a id="90e234ad-cc9b-4591-9add-565065c2698d"></a>InformationProcessingSystemInCommunication
-A <a href="#6107EEA5-1A13-46e4-83FB-14740437B814"></a><a href="#115F2F9B-21F3-4903-8EAA-AB3AEFE97461"><font color="#0000ff"><u>Device</u></font></a><font color="#0000ff"><u>State</u></font> (and an EventParticipant) when a Device is communicating. 
+An ActiveParticipation where an InformationProcessingSystem is communicating. 
 
 
 ### <a id="9881a5a7-ec98-461f-a1a3-b7e2b2cfbd7d"></a>inLanguage
-An <a href="#BBC06281-340F-458f-A057-82193F32C9DD"><font color="#0000ff"><u>rdf:type</u></font></a> <a href="#DCE662F5-7BDB-457e-AE7E-2E5FE43DBA1A"><font color="#0000ff"><u>relationship</u></font></a> that asserts a <a href="#675A5C23-0746-43d0-96D0-AF0DF72CD697"><font color="#0000ff"><u>Representation</u></font></a> is in a particular <a href="#82652FF5-258F-459c-BC7F-6DAC65E1ECA1"><font color="#0000ff"><u>Language</u></font></a>
+An rdf:type relationship that asserts a Representation is in a particular Language
 
 
 ### <a id="79f72fb1-6350-4761-96c8-f6d1358566f6"></a>inRepresentation
-
+A couple that asserts a Representation is part of another Representation - e.g. a DocumentSection in a WorkOfDocumentation, or a surname within a person's full name.
 
 ### <a id="9f9982b7-12c3-432a-b5cc-0195eb5708b1"></a>Installed
 A temporal part which fulfils a ReplaceableLifespan.
 
 ### <a id="dad686c5-7e5c-4458-994c-851f93b720bb"></a>IntelligenceAgency
-
+A GovernmentOrganization that collects, analyzes or disseminates intelligence.
 
 ### <a id="ba6ae5da-ab80-41f2-8ca6-d39fcb0f3a86"></a>IntermittentAccess
-
+An Access with one or more gaps in time - e.g. occasional use of a neighbor's lawnmower.
 
 ### <a id="c3881149-3b9c-4a78-85fc-17f57e070c1c"></a>InternationalCoalition
-
+An Alliance of nations that have agreed to pursue a particular course of action together - e.g. fighting a war.
 
 ### <a id="6cedcd94-0f0c-4407-a2d0-cb7a0bc91ea2"></a>isDisposedTo
-
+An rdf:type relationship that asserts a State is a member of a Disposition - i.e. it is disposed to (capable of, tends to, etc.) that disposition.
 
 ### <a id="53f6c6c7-1dab-408b-98f3-162e7c72f95a"></a>isIdentifiedBy
-A <a href="#C3A36E36-0C73-4af7-88E3-81C9243CE456"><font color="#0000ff"><u>hasName</u></font></a> <a href="#DCE662F5-7BDB-457e-AE7E-2E5FE43DBA1A"><font color="#0000ff"><u>relationship</u></font></a> that asserts an <a href="#315E6AD3-F2DA-4f69-864F-DA2B95121E2E"><font color="#0000ff"><u>Identifier</u></font></a> identifies a <font color="#0000ff"><u>Thing</u></font>
+A hasName relationship that asserts an Identifier identifies a Thing
 
 ### <a id="64a956ae-f567-458a-b64c-9204311970ea"></a>ISO3166_1Alpha_3
-ISO 3166-1 alpha 3 (3-Letter <a href="#92EBA9B9-48C2-4082-9FE5-603977BD6846"><font color="#0000ff"><u>Country</u></font></a> Code)
+ISO 3166-1 alpha 3 (3-Letter Country Code)
 
 
 ### <a id="098e6261-4d32-475c-8de1-33daa558d478"></a>iso8601DurationRepresentation
-A ISO8601 duration (as <a href="#57843280-4451-47eb-9616-B0843FE4E2C5"><font color="#0000ff"><u>xsd:duration</u></font></a>) that represents the duration of states within this set. 
+An ISO 8601 duration (as xsd:duration) that represents the duration of states within this set. 
 
-This representation is also encoded in the URI of the SetOfStatesWithParticularDuration, this is an additional required <a href="#4A8E5877-32DF-428f-9A60-6AC3D083FFCA"><font color="#0000ff"><u>attribute</u></font></a> to enable querying by duration and SPARQL temporal operations.
+This representation is also encoded in the URI of the SetOfStatesWithParticularDuration, this is an additional required attribute to enable querying by duration and SPARQL temporal operations.
 
 ### <a id="75dbf1ee-2c1f-4131-95e2-1d476a1eae31"></a>iso8601PeriodRepresentation
-A ISO8601 datetime that represents the ParticularPeriod. 
+An ISO 8601 datetime that represents the ParticularPeriod. 
 
-This representation is also encoded in the URI of the period, this is an additional required <a href="#4A8E5877-32DF-428f-9A60-6AC3D083FFCA"><font color="#0000ff"><u>attribute</u></font></a> to enable querying by dateTime and SPARQL temporal operations. The literal string shall be encoded in UTC (Coordinated Universal Time) but unlike the URI, it must be punctuated. For example: "2007-01-18T15:30:00"
+This representation is also encoded in the URI of the period, this is an additional required attribute to enable querying by dateTime and SPARQL temporal operations. The literal string shall be encoded in UTC (Coordinated Universal Time) but unlike the URI, it must be punctuated. For example: "2007-01-18T15:30:00"
 
 
 ### <a id="37400026-3e6b-4960-a8e8-832c55ddb10f"></a>isRepresentedAs
-A couple that asserts a <a href="#675A5C23-0746-43d0-96D0-AF0DF72CD697"><font color="#0000ff"><u>Representation</u></font></a> is part of another Representation
+A couple that asserts a representation (a set of instances of the same reference), in some way, refers to a thing.
 
 
 ### <a id="52e9683f-dea0-4845-b75c-d2b218f5bb49"></a>Journey
-An EndToEndActivity<font color="#0000ff"><u> </u></font>which is made up of two or more Movements
+An EndToEndActivity which is made up of two or more Movements
 
 
 ### <a id="33330343-4547-4cf1-9277-f2eb5548724f"></a>Language
@@ -1421,14 +1423,14 @@ A SetOfRepresentations that is a spoken or written form of human communication
 
 
 ### <a id="72dabead-12c8-459f-bfba-7dc588c8dfea"></a>LanguageProficiency
-A <a href="#92CDC810-9DFA-476b-A2E7-33121F65905B"><font color="#0000ff"><u>ClassOfPersonState</u></font></a> indicating the proficiency a person has in a particular language at that state in their life.
+A Skill indicating the proficiency a person has in a particular language at that state in their life.
 
 
 ### <a id="ceb757c2-dfa7-441b-8168-1414ecd7ee0d"></a>LawEnforcementOrganization
-
+A GovernmentOrganization that enforces the laws of a country or region by discovering, deterring, rehabilitating or punishing people who break those laws.
 
 ### <a id="844d3dfd-ded3-4e8b-918f-9807f6c2e047"></a>LegalOwner
-
+A RightHolder in a LegalOwnership - i.e. the legal owner of a State.
 
 ### <a id="eec532c6-eee0-4e16-a988-00d73ee51c3d"></a>LegalOwnership
 An activity between an Actor and the state they own as per some legal document
@@ -1449,39 +1451,39 @@ A State that is a self-sustaining, cellular, and genetically organized spatiotem
 A System that is also a Living Organism, composed of interdependent subsystems that collectively sustain, regulate, and reproduce the organism as a unified spatiotemporal extent.
 
 ### <a id="39c677c9-089d-48ea-bc7e-dbfc894282ca"></a>Measure
-An Characteristic which is measurable on a scale
+A Characteristic which is measurable on a scale
 
 
 ### <a id="d3b045b1-2135-4cec-9a1f-2986d9038ee7"></a>Meeting
 An activity where the attendees communicate with each other either in the same space or across space e.g. virtual meeting.
 
 ### <a id="f70fd007-984d-4f91-9e0e-3b5ee8279a19"></a>MilitaryOrganization
-
+A GovernmentOrganization that conducts warfighting, peacekeeping and emergency civil support.
 
 ### <a id="c34720c0-a432-485d-a44d-19bfae953a9a"></a>Modifier
-An <a href="#C5AB420C-1AB6-479a-97E1-4F2FD37725CB"><font color="#0000ff"><u>EventParticipant</u></font></a> where a <a href="#D09EDE21-E862-4ec1-BC0F-045CCE5454A9"><font color="#0000ff"><u>ResponsibleActor</u></font></a> participates in a <a href="#3EF09CE4-79B0-42be-9AA1-12B97611BF2B"><font color="#0000ff"><u>Modify</u></font></a> event as a modifier
+An ActiveParticipation where an Actor participates in a Modify activity as a modifier
 
 
 ### <a id="f2955095-992d-4356-8f56-c48422011985"></a>Modify
-A LifecycleEvent where something is changed
+A LifecycleActivity where something is changed
 
 
 ### <a id="5d61d503-bf44-4069-a8e1-0f9cea34ea91"></a>Movement
-An Activity where an <a href="#F4EDE167-6F5A-417d-9984-0221CCDF752C"><font color="#0000ff"><u>Entity</u></font></a> moves from one place to another.
+An Activity where a State moves from one place to another.
 
 
 ### <a id="53e385f5-19e0-431a-970f-e49f3f6e6680"></a>Name
-A <a href="#675A5C23-0746-43d0-96D0-AF0DF72CD697"><font color="#0000ff"><u>Representation</u></font></a> that is used to refer to something, usually in context of a NamingScheme.
+A Representation that is used to refer to something, usually in context of a NamingScheme.
 
 Examples:
-"Michael Caine"  - stage name for Maurice Micklewhite
+"Michael Caine" - stage name for Maurice Micklewhite
 
 
 ### <a id="a8c23395-92c8-4f26-9b16-e4103d40656c"></a>NamingScheme
-
+A RepresentationScheme and SetOfNames whose members are all the Names that belong to a particular scheme - e.g. an organization's staff numbers, or the primary keys of a database.
 
 ### <a id="8adf110d-ef60-4f98-8d29-bdb92ac83537"></a>Nation
-The people of a <a href="#92EBA9B9-48C2-4082-9FE5-603977BD6846"><font color="#0000ff"><u>Country</u></font></a> (or group of Countries recognised as a Nation).
+The people of a Country (or group of Countries recognised as a Nation).
 
 Note: this is distinct to a Country which is the land mass under control by the Nation, though ISO Country codes are regularly used to also identify Nations. 
 
@@ -1490,22 +1492,22 @@ Note: this is distinct to a Country which is the land mass under control by the 
 A PersonName that is an unofficial or casual name
 
 Note:
-An nickname will often be applied to a <a href="#47301D66-CBD5-4d10-9481-B66966A3F3A2"><font color="#0000ff"><u>State</u></font></a> of the Person, as these tend to be non-permanent names
+An nickname will often be applied to a State of the Person, as these tend to be non-permanent names
 
 
 ### <a id="614ee53a-7d7e-4ec3-adfe-717993b33ff6"></a>NotForProfitOrganization
-
+An Organization that reinvests or distributes all of its income, so that it makes no profit.
 
 ### <a id="0c6d0460-64c1-4f18-9e40-6acf68eff05f"></a>Observation
-An Event where a State is observed by another State (e.g. a Person or InformationProcessingSystem).
+An Activity where a State is observed by another State (e.g. a Person or InformationProcessingSystem).
 
 
 ### <a id="6740ad35-e10e-4d52-97d0-1c13cee004d6"></a>Observed
-A Participantion of the thing being observed
+A Participation of the thing being observed
 
 
 ### <a id="df9f0577-950b-4768-87a6-c9f651c0ebf7"></a>Observer
-
+An ActiveParticipation where a State observes another State in an Observation - e.g. a person watching a vehicle, or a camera recording it.
 
 ### <a id="e09d8f52-5b28-4ee6-af3a-935467b8dc45"></a>Organization
 An Actor  whose coordinated human members form a unified, responsible actor within a shared spatiotemporal extent. Can be considered a fusion of states of persons which is both as a collective a responsible actor and a human-made system.
@@ -1514,29 +1516,31 @@ An Actor  whose coordinated human members form a unified, responsible actor with
 
 
 ### <a id="8ac8c943-9449-4a10-839b-107b3e5d712f"></a>OrganizationIdentifier
+An Identifier used to identify an Organization.
 
+Examples: a DUNS number, a VAT number, a Companies House number, a registered charity number.
 
 ### <a id="bcbeed33-5dd4-4af8-97d8-a5e784d3cd84"></a>OrganizationName
-
+A Name used to refer to an Organization.
 
 ### <a id="72710367-542e-48c1-bf36-e3552f80d6fe"></a>OSGridReference
 A GeoIdentity that is an Ordnance Survey Grid Reference - i.e. pertaining to Great Britain.
 
 
 ### <a id="d4a2871b-b281-42a1-aa43-b3de9f5123c9"></a>OwnedLegally
-
+A RightTo in a LegalOwnership - i.e. the State that is legally owned.
 
 ### <a id="b47636e7-e6c4-456f-b755-8ad164240a33"></a>Participation
 A temporal part which participates in an Activity.
 
 ### <a id="20bba6fa-cd95-4232-837e-c49564401315"></a>ParticipationInGovernance
-
+A Participation where a PersonOrOrganization takes part in a GovernanceActivity - e.g. a candidate standing in an election.
 
 ### <a id="244a8229-b9b1-4a12-9d19-aa0eb090397e"></a>ParticularPeriod
 A Period that is a specific, contiguous extent of time.
-IMPORTANT NOTE: The URI of a <a href="#2173F463-524C-457c-B106-51322F64F122"><font color="#0000ff"><u>ParticularPeriod</u></font></a> shall be encoded in UTC (Coordinated Universal Time) and as follows:
+IMPORTANT NOTE: The URI of a ParticularPeriod shall be encoded in UTC (Coordinated Universal Time) and as follows:
 http://iso8601.iso.org/20070118T153000
-Where the content <a href="#FA4DDF04-16DA-4b5c-AE9A-6AB8CD07DCDB"><font color="#0000ff"><u>after</u></font></a> the / is encoded without punctuation and without the trailing "Z". In the example above, the punctuated equivalent would be "2007-01-18T15:30:00Z"
+Where the content after the / is encoded without punctuation and without the trailing "Z". In the example above, the punctuated equivalent would be "2007-01-18T15:30:00Z"
 The reason behind using a URI is that receiving systems can resolve the periods of time and de-duplicate. 
 Examples:
 Tuesday 28th August 2018
@@ -1545,7 +1549,7 @@ December 1944
 
 
 ### <a id="741940e7-e8c9-4ac5-84d5-587edf94316a"></a>PartNumber
-A unique Identifier for the a HumanMadeSystem. Note:  this is different to a serial number which is unique to each HumanMadeSystem.
+A unique Identifier for a kind of HumanMadeSystem. Note: this is different from a serial number which is unique to each HumanMadeSystem.
 
 ### <a id="22ff57c4-8d8e-4dd9-9a13-c1bf545a76b5"></a>PartOfFacility
 RealEstate that is contained within a Facility - e.g. a room, laboratory, floor, etc.
@@ -1553,23 +1557,23 @@ RealEstate that is contained within a Facility - e.g. a room, laboratory, floor,
 
 
 ### <a id="0b6c41d7-1cbe-4e4d-bf97-71ef8ecc088d"></a>PartyInCommunication
-An Activity that is part of (usually one end of) a <a href="#6698805F-F492-4f1f-954C-E1EB3C53E148"><font color="#0000ff"><u>Communication</u></font></a> .
+An Activity that is part of (usually one end of) a Communication.
 
-Sometimes, all we know about a <a href="#A5713B2C-E098-4dd2-BD46-42DA51899FEA"><font color="#0000ff"><u>PartyInCommunication</u></font></a> is their <a href="#A82378B9-9774-46b9-9845-CC75BE882F06"><font color="#0000ff"><u>CommunicationsIdentifier</u></font></a> (phone number, e-mail address, maybe even just an IP address) so the <a href="#FBA54EEF-91BF-4ba2-8B67-79C899963149"><font color="#0000ff"><u>isIdentifiedBy</u></font></a> <a href="#DCE662F5-7BDB-457e-AE7E-2E5FE43DBA1A"><font color="#0000ff"><u>relationship</u></font></a> may be applied to PartyInCommunication
+Sometimes, all we know about a PartyInCommunication is their Identifier (phone number, e-mail address, maybe even just an IP address) so the isIdentifiedBy relationship may be applied to PartyInCommunication
 
 
 ### <a id="673a1da9-3a5d-4310-9752-f0899f31de5d"></a>Person
 A human Living Organism and Actor with a spatiotemporally bounded existence from birth to death.
 
 ### <a id="2fc68ab4-c9ca-4f8b-aecf-9c400c43ad1a"></a>PersonInCommunication
-
+An ActiveParticipation where a Person communicates in a PartyInCommunication.
 
 ### <a id="7f24585b-f372-4e3b-86c8-c15c702252d7"></a>PersonName
-A <a href="#7D7CC966-56EB-4220-A650-A993E598F2E2"><font color="#0000ff"><u>Name</u></font></a> used to identify / refer to a Person
+A Name used to identify / refer to a Person
 
-Note: this is the full name as known to the organisation managing the NamingScheme. For first names, surnames, etc. use a subtype of PersonName
+Note: this is the full name as known to the organization managing the NamingScheme. For first names, surnames, etc. use a subtype of PersonName
 
-A <a href="#F114F86C-3BA8-4be7-A686-A1D80002DF28"><font color="#0000ff"><u>PersonName</u></font></a> may be composed of Surname, GivenName, etc. using the <a href="#7238489D-6802-4733-9F7F-9B31D02B3C81"><font color="#0000ff"><u>inRepresentation</u></font></a> <a href="#DCE662F5-7BDB-457e-AE7E-2E5FE43DBA1A"><font color="#0000ff"><u>relationship</u></font></a>
+A PersonName may be composed of Surname, GivenName, etc. using the inRepresentation relationship
 
 
 ### <a id="cc6c3605-ccf7-4f23-af4c-0be46f1fb5f5"></a>PersonOrOrganization
@@ -1583,17 +1587,17 @@ The title associated with the name of the person.
 A State that is a physical chunk of the earth that provide useful subdivisions for locating other states within e.g. chunks of land, airspace, land and airspace, countries, continents, economic areas, buildings, settlements etc. Regions of earth can be spatially separated (e.g. economic areas).
 
 ### <a id="9da639df-9d82-42c6-85e6-153790f6bdb1"></a>Possession
-A Relationship between a <a href="#D09EDE21-E862-4ec1-BC0F-045CCE5454A9"><font color="#0000ff"><u>ResponsibleActor</u></font></a> and an <a href="#40231334-5ACC-4dd4-A8C1-05012E2170E0"><font color="#0000ff"><u>Asset</u></font></a> they have in their possession.
+An Access activity where a PersonOrOrganization has a State in their possession.
 
-Note: this is separate to ownership - e.g. the possessor may well be the owner (use the <a href="#FDD94D9F-F343-4c1b-9688-752C896A3C7C"><font color="#0000ff"><u>owns</u></font></a> relationship) but may also be a result of borrowing, theft, temporary custodianship, 
+Note: this is separate to ownership - e.g. the possessor may well be the owner (use LegalOwnership) but may also be a result of borrowing, theft or temporary custodianship. 
 
 
 ### <a id="5aa9b0b5-3219-4d62-b41a-9f3452c8b831"></a>PostalCode
-A GeoIdentity used to (partially) identify and address
+A GeoIdentity used to (partially) identify an address
 
 
 ### <a id="d5618a34-72b6-4b6f-a139-e89520ab8d05"></a>Provision
-
+A Participation where an Artefact is used to provide the service in an Account - e.g. a bank card for a bank account, or a router for an internet service.
 
 ### <a id="ddef4a69-71a5-490f-98ce-6e55f8298feb"></a>published
 ParticularPeriod of publication of the respective document.
@@ -1604,26 +1608,26 @@ A PlaceOnEarth that has been defined or constructed for the purpose of ownership
 
 
 ### <a id="886997cb-23d6-4e9b-a432-769ba6ae0a95"></a>Recognizer
-
+A Participation where a PersonOrOrganization recognizes the right in an Entitlement - e.g. the organizer of a concert, or a nation whose laws uphold the right.
 
 ### <a id="6b68585b-ab19-48a0-8254-1d6768f88833"></a>RecurringTimespan
-
+An IntermittentTimespan made up of regularly recurring timespans - e.g. every Tuesday from 28 August 2018 to 2 October 2018. The recurrence is described by an ICalRepresentation, and the whole is bounded by a start and an end ParticularPeriod.
 
 ### <a id="de6b8201-3ff0-4dba-9b2a-01bb02dc6ec3"></a>RegionalConstituency
-An Organization of human members associated with a specific place on Earth, forming a unified, spatiotemporally bounded collective actor.  The people can be residing or entitled to reside or vote in a particular place on Earth.
+An Organization of human members associated with a specific place on Earth, forming a unified, spatiotemporally bounded collective actor. The people can be residing or entitled to reside or vote in a particular place on Earth.
 
 
 ### <a id="eb604fc5-9503-4dcb-aa73-e88eab5aad0d"></a>RegionOfCountry
 A PlaceOnEarth that is a general subdivision of a Country e.g. cities, towns, counties, states, etc.
 
 ### <a id="25fc7fb1-c913-4aa5-a195-79851bd26149"></a>Religion
-
+An Organization made up of all the people who share the same religious belief. A Religion may be part of another Religion - e.g. Catholicism as part of Christianity.
 
 ### <a id="3435e326-9a16-4cde-b691-b998f89ba6e0"></a>ReligiousOrganization
-
+An Organization formed around a particular religious belief.
 
 ### <a id="d71ca01c-58a9-48a5-b92c-589df7519f47"></a>ReplaceableLifespan
-A fusion of integral parts that can be installed and uninstalled with its identity  persisting throughout any period of installation or uninstallation. Replaceable lifespans are not inherently integral or dependants of a whole.
+A fusion of integral parts that can be installed and uninstalled with its identity persisting throughout any period of installation or uninstallation. Replaceable lifespans are not inherently integral or dependants of a whole.
 
 ### <a id="a4a8f4f5-edc5-48a9-a926-024a25801f5f"></a>Representation
 A SetOfSigns that symbolize or refer to other <i>Things.</i> Examples: 
@@ -1631,34 +1635,34 @@ A SetOfSigns that symbolize or refer to other <i>Things.</i> Examples:
 (2) an photograph of a vehicle; 
 (3) a document (though not an individual copy of a document) 
 <i>
-</i><i>Signs</i> are <i>States</i> that symbolize or refer to other <i>States</i>. They can take many forms: a spoken or written word, a drawing, a printed symbol, or any other communicative mark. In most situations we are not concerned with individual instances of a sign. For example, no single occurrence of the word "IES" in this document, on its own represents the IES ontology. Rather, any occurrences -whether printed on paper, scribbled in a notebook, or stored digitally, conveys the reference. For this reason, the use of SetOfSigns, or more specifically Representations are more useful. An exception might be a specific, unique sign (for example, graffiti on a particular vehicle) where that single occurrence is significant. This differentiation between individual instances of a sign and the collection is useful in regards to documents (See Document for more details).
+</i><i>Signs</i> are <i>States</i> that symbolize or refer to other <i>States</i>. They can take many forms: a spoken or written word, a drawing, a printed symbol, or any other communicative mark. In most situations we are not concerned with individual instances of a sign. For example, no single occurrence of the word "IES" in this document, on its own represents the IES ontology. Rather, any occurrences -whether printed on paper, scribbled in a notebook, or stored digitally, conveys the reference. For this reason, the use of SetOfSigns, or more specifically Representations are more useful. An exception might be a specific, unique sign (for example, graffiti on a particular vehicle) where that single occurrence is significant. This differentiation between individual instances of a sign and the collection is useful in regards to documents (see IndividualDocument for more details).
 Sometimes it is important to establish arbitrary categories of Representation - such as "pictures of kittens" or "educational films". A <i>SetOfRepresentations</i> can be used to collect together all Representations of similar content.
 
 
 ### <a id="f014d221-b422-4776-bffa-21d53afde0c6"></a>RepresentationScheme
-
+A SetOfRepresentations that collects the Representations belonging to one scheme - e.g. a classification or a coding system.
 
 ### <a id="344e42f1-2ac3-4fe8-bf30-c78285944484"></a>representationValue
-The examplar text, number, etc. of a <a href="#675A5C23-0746-43d0-96D0-AF0DF72CD697"><font color="#0000ff"><u>Representation</u></font></a>
+The exemplar text, number, etc. of a Representation
 
 
 ### <a id="a8b29c2f-f558-48ca-a3d4-7f05d067d384"></a>RightGrantingArtefact
-
+A Participation where an Artefact grants the right in an Entitlement - e.g. a printed ticket that gives entry to a concert.
 
 ### <a id="71f225ee-0dae-4363-9d8e-bc5b34db62f3"></a>RightHolder
-
+A Participation where a PersonOrOrganization holds the right in an Entitlement.
 
 ### <a id="9e747a74-553d-4d62-b0f5-e66afd9679f2"></a>RightTo
-
+A Participation where a State is what the right in an Entitlement applies to - e.g. the seat at a concert, or the house that is owned.
 
 ### <a id="327f0797-a422-4456-806c-5aaa1e954f29"></a>RoomNumber
-
+A GeoIdentity used to identify a room within a building - e.g. "Room 101".
 
 ### <a id="08f7bc6a-0df3-4bae-8cd9-5eb21e3f6ff1"></a>schemeMasteredIn
-
+A couple linking a NamingScheme to the InformationProcessingSystem that is the master for its Names - i.e. each Name is unique only within that system.
 
 ### <a id="20d7d2a7-0b41-417a-afab-9ecb97dc710e"></a>schemeOwner
-
+A couple linking a NamingScheme to the PersonOrOrganization that governs and uses it.
 
 ### <a id="ae5d82ec-1024-4f49-ad0d-f7cf7486a296"></a>SerialNumber
 An Identifier for HumanMadeSystem that has been assigned at manufacture. Example Value: 123ABC456DEF.
@@ -1720,55 +1724,57 @@ States with duration 4 days, 12 hours (P4DT12H)
 States with duration 1 year, 3 days, 2 hours, 5 minutes (P1Y3DT2H5M)
 
 ### <a id="18182b3f-22e3-4682-a4ce-5bd09e6c3c09"></a>SetOfTimeBoundedStates
-A <a href="#3C13E07D-5796-4d03-9EBC-C75277E87CA4"><font color="#0000ff"><u>ClassOfElement</u></font></a> whose instances all begin and end within the bounds specified for the Class. In other words, a class that is defined by the temporal extent of its members. 
+A SetOfStates whose instances all begin and end within the bounds specified for the set. In other words, a set that is defined by the temporal extent of its members. 
 
-Note, if either the begin or end bound are missing, it is taken to be indeterminate. For example, if the begin bound is 1st Jan 2018, the class has instances that all started after that date, and their end is irrelevant. 
+Note, if either the begin or end bound are missing, it is taken to be indeterminate. For example, if the begin bound is 1st Jan 2018, the set has instances that all started after that date, and their end is irrelevant. 
 
 Example:
 Everything that began and ended in the year 1900 - this would include all activities that took place within that year (but did not extend beyond it), everything created and destroyed within that time, and everything that was born and died during the period. 
 
 
 ### <a id="3f29e849-d48b-43ad-8d3c-0dfd553e7625"></a>SetOfUniverseMates
-
+A SetOfStates whose members are all part of the same universe (universe-mates).
 
 ### <a id="310edd2b-0086-4fc7-ba59-46ac001b0ebf"></a>Sex
 An instance of this is a set of living organisms which share the same sex.
 
 
 ### <a id="0600cef2-32e9-4cbd-899a-1319379aebab"></a>Sign
-An individual utterance (e.g. a spoken word, a written word, a drawn or printed symbol, etc.) that signify a State - i.e. uttered in order to refer to something
+An individual utterance (e.g. a spoken word, a written word, a drawn or printed symbol, etc.) that signifies a State - i.e. uttered in order to refer to something
 
 ### <a id="d145d3ef-5d69-4ecd-97ba-47dabd663bb5"></a>similarState
-
+An rdf:type relationship that asserts a State is a member of a SimilarUniverseMates - i.e. it is similar to the other members.
 
 ### <a id="7a24f038-9167-45b3-91c5-7f4ac9729d53"></a>SimilarUniverseMates
+A SetOfUniverseMates whose few members are similar to each other in a particular way - e.g. two people who look alike.
 
+Note: if the similarity is shared by a large part of a population, such as the color of a vehicle, use a Characteristic instead.
 
 ### <a id="90de0c27-8ee7-4e15-92a5-031319613db5"></a>Skill
-
+A Capability and SetOfPersons whose members all have the same skill - e.g. people able to drive a car.
 
 ### <a id="4efe40ac-08c0-40b7-bc68-b11d0306ee78"></a>spokenLanguage
 The language in which someone is proficient
 
 
 ### <a id="8343be41-469d-40b8-bff2-1c3b78488d6f"></a>startBoundOfSet
-A <a href="#DCE662F5-7BDB-457e-AE7E-2E5FE43DBA1A"><font color="#0000ff"><u>relationship</u></font></a> linking a <a href="#E7A659A5-9059-4ea5-8FAB-8A29AFC47D9A"><font color="#0000ff"><u>TimeBoundedClass</u></font></a> to the <a href="#2173F463-524C-457c-B106-51322F64F122"><font color="#0000ff"><u>ParticularPeriod</u></font></a> that marks the beginning bound date of its instances
+A couple linking a SetOfTimeBoundedStates to the ParticularPeriod that marks the beginning bound date of its instances
 
 
 ### <a id="ee38c8df-437f-46cc-92f5-45bd93724afe"></a>Surname
 A PersonName that is their inherited or married name
 
 Note:
-A surname will often be applied to a <a href="#47301D66-CBD5-4d10-9481-B66966A3F3A2"><font color="#0000ff"><u>State</u></font></a> of the Person, as names tend to change over time
+A surname will often be applied to a State of the Person, as names tend to change over time
 
 
 ### <a id="a0cf4d1d-294d-41ca-8baa-b8bc12efe9b2"></a>System
 A Fusion of Integral Parts whose constituent states are functionally or causally interdependent, forming an organized whole whose identity depends on the continued interaction of those parts within a shared spatiotemporal extent.
-For example,  a motorized road vehicle - made up of an engine, a chassis and wheels.
+For example, a motorized road vehicle - made up of an engine, a chassis and wheels.
 
 
 ### <a id="1ee0fdbc-cd86-4bc7-bc55-8c7840593bff"></a>Team
-
+An Organization formed around a particular pursuit or task.
 
 ### <a id="6580ef28-1512-4ed7-b321-75e5ecea670a"></a>Tendency
 A Disposition where all the instances share the same tendency
@@ -1777,10 +1783,10 @@ Example: People who tend to violence
 
 
 ### <a id="ea37530e-a5c7-46d4-9a47-68dfb03e843c"></a>TerroristOrganization
-
+An Organization that carries out acts of terror to achieve a political or ideological goal.
 
 ### <a id="068b5b19-170e-4766-959d-2e00e412b568"></a>Ticket
-
+A WorkOfDocumentation that grants a right to take part in an Activity - e.g. to travel on a train or attend a concert. A Ticket can have many copies (IndividualTickets), printed or stored on devices.
 
 ### <a id="53d0d18a-d2da-41fd-bd59-9092874411bd"></a>Title
 The title of the respective document.
@@ -1789,40 +1795,37 @@ The title of the respective document.
 ### <a id="36d10e0e-9301-4295-ad6d-16ef5f9ea82a"></a>TOID
 TOIDs (TOpographic IDentifiers) are unique and persistent identifiers created and managed by Ordnance Survey Great Britain to identify topographic objects in OS datasets. 
 
-Example: the <a href="#79D9049D-E63F-4c94-B348-49506A75B9F8"><font color="#0000ff"><u>TOID</u></font></a> for the Tower of London is osgb1000006032892.
+Example: the TOID for the Tower of London is osgb1000006032892.
 
 
 ### <a id="5bccfd0d-d48e-4765-83f6-7056d7cd89a2"></a>TransactionActivity
-
+An Activity that is a step in buying, selling or exchanging something - e.g. placing an order, negotiating a price, or the Exchange itself. A TransactionActivity may be part of an EndToEndTransaction.
 
 ### <a id="4cf340d7-474d-40d7-9416-102964083670"></a>TransactionParticipant
-The parties involves in the transaction. This normally is the same parties which as the RightsHolders to the items which are part of the transaction e.g. those that have the right to sell a set of goods and those that own the money to pay for them.
+The parties involved in the transaction. These are normally the same parties as the RightHolders to the items which are part of the transaction e.g. those that have the right to sell a set of goods and those that own the money to pay for them.
 
 ### <a id="2d2db9cc-7e06-45ca-b239-03603271cb32"></a>Usage
-A hasAccessTo relationship between a <a href="#D09EDE21-E862-4ec1-BC0F-045CCE5454A9"><font color="#0000ff"><u>ResponsibleActor</u></font></a> and an <a href="#40231334-5ACC-4dd4-A8C1-05012E2170E0"><font color="#0000ff"><u>Asset</u></font></a> they use.
+An Access activity where a PersonOrOrganization uses a State.
 
-Note: more often than not, this will be a statement of occasional use, so the instance of the <a href="#100B93CD-937E-4fdd-8851-02D1DC07F5B6"><font color="#0000ff"><u>ResponsibleActorState</u></font></a> should also be an instance of DiscontinuousState. In rarer occasions, it may be used to highlight a single, continuous use, but generally this would be modelled with the appropriate type of <a href="#B376370E-F5E8-4287-A3EC-AC35532919B1"><font color="#0000ff"><u>Event</u></font></a> and EventParticipants
+Note: more often than not, this will be a statement of occasional use, so the Access should also be an IntermittentAccess. On rarer occasions, it may be used to highlight a single, continuous use, but generally this would be modelled with the appropriate type of Activity and Participations
 
 
 ### <a id="2a33309a-f899-469f-8133-db01cfdb5e68"></a>Vehicle
-
+A HumanMadeSystem that provides a means of transportation - e.g. a car, an aircraft or a ship.
 
 ### <a id="b9acf20b-311c-4be0-bfd4-a86912c80692"></a>VersionNumber
 The number or code that identifies the version of something.
 
 
 ### <a id="3f57b7ac-28b9-445d-bb0b-fe4405a6c933"></a>versionOf
-A relationship between a VersionOfDocument and the WorkOfDocumentation it is a version of.
+An rdfs:subClassOf relationship between a VersionOfDocument and the WorkOfDocumentation it is a version of.
 
 
 ### <a id="c49821cb-0b40-4cbd-835e-557fdd018663"></a>VersionOfDocument
-A <a href="#F0B48978-D4E4-45a4-8238-091A5B714D82"><font color="#0000ff"><u>WorkOfDocumentation</u></font></a> and a <a href="#E7A659A5-9059-4ea5-8FAB-8A29AFC47D9A"><font color="#0000ff"><u>TimeBoundedClass</u></font></a> that is a versionOf a WorkOfDocumentation
+A WorkOfDocumentation and a SetOfTimeBoundedStates that is a versionOf a WorkOfDocumentation
 
 
 ### <a id="068fd872-409b-4565-8ea3-00d9a515ec60"></a>WorkOfDocumentation
 A Representation that is the general case of a document - i.e. "War and Peace" as opposed to "My copy of War and Peace".
-
-
-### <a id="52d91440-7660-4e04-a9c9-91c5cb0f9957"></a>dcterms:source
 
 
