@@ -17,6 +17,38 @@ For ontology development, Semantic Versioning is interpreted as follows:
 
 ---
 
+## [0.2.0] - 2026-12-18
+
+### Added
+- `PlaceOnEarth` class, a `State` that is a physical chunk of the Earth providing a useful subdivision for locating other states within, e.g. countries, continents, economic areas, buildings. It replaces `RegionOfEarth` and also stands in for the general class `Location` (See the note below)
+- `GeodeticPlace` class, a `State` at rest relative to a frame of reference such as the Earth, one of its tectonic plates, or the Moon. It is what a coordinate, a line on a map or a boundary polygon picks out, and is the IES superclass that grounds `geo:Geometry`
+- `SetOfGeodeticPlaces`, the powertype of `GeodeticPlace`
+- `SetOfCRSPlaces`, a coordinate reference system (CRS) treated as the set of all geodetic places that can be expressed in it
+- `hasGeodeticCounterpart`, a counterpart relation which grounds `geo:hasGeometry` into IES
+- `inCRS`, a sub-property of `rdf:type` with domain `GeodeticPlace` and range `SetOfCRSPlaces`. It mirrors a property under consideration for GeoSPARQL and will be swapped for that property when it is published
+- `geo:Geometry` is declared a subclass of `GeodeticPlace`, and `geo:hasGeometry` a sub-property of `hasGeodeticCounterpart`
+- Updated reference to ies-top terms that have changed e.g. `SpatiotemporalExtent` to `RegularSpacetimeExtent`
+- Changes to the Location hierarchy: `Country` now extends `PlaceOnEarth`; `GeographicFeature`, `RegionOfCountry` and `RealEstate` are now narrower concepts of `PlaceOnEarth`
+- `RealEstate` given a definition and `Address`, `Facility` and `PartOfFacility` definitions reworded in terms of `RealEstate`
+- `GeoIdentity` and `RegionalConstituency` definitions reworded to refer to places on Earth
+
+
+### Changes
+- Update IES-Core inline with the changes made in RC2 of IES-Top including updating references to IES-Top terms that have changed e.g. SpatiotemporalExtent to RegularSpacetimeExtent and migrating instances of rdf:Property to use either owl:ObjectProperty or owl:DataTypeProperty. This is inline with what was previously used in the RDF serialization of IES version 4 and onwards
+- `ParticipationInGoverance` renamed to `ParticipationInGovernance` (typo)
+- Licence header in TTL fixed
+- Fixed the ontology declaration at the top of the TTL - previously the ontology was declared twice, once under the namespace prefix
+- `versionOf` and `format` now are `rdfs:subProperty rdfs:subClassOf`
+- `hasSex` domain is now `LivingOrganism`
+- `category` domain is now `Thing`
+
+### Removed
+- `Location` removed. See the note below
+- `GeoPoint`, `Latitude`, `Longitude`, `Easting` and `Northing` removed. Coordinates are now carried by GeoSPARQL geometry literals rather than by IES identifier classes
+- `RegionOfEarth`, merged into `PlaceOnEarth`
+- `hasGeoSparqlRepresentation` (which was a placeholder from RC1), superseded by `hasGeodeticCounterpart`
+- removed redundant subclass of `ies_core:Gender` - was `rdfs:subClassOf ies_top:SetOfStates` as well as `rdfs:subClassOf ies_core:SetOfLivingOrganisms`
+
 ## [0.1.0] - 2025-10-10
 
 ### Added
